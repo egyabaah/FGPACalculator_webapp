@@ -1,0 +1,5 @@
+Flask
+flask
+Flask-Session
+Flask-FontAwesome
+flask_fontawesome 
