@@ -1,0 +1,167 @@
+{% extends "layout.html" %} {% block title %} Home {% endblock %} {% block
+script %} {% endblock %} {% block main %}
+
+<h4>The table below illustrates your GPA for the respective semesters</h4>
+
+<table id="UserGPA" class="twoctable">
+  <thead style="background-color: white">
+    <tr>
+      <th>Year/Sem</th>
+      <th>GPA</th>
+    </tr>
+  </thead>
+  {% for year in myvals["userGPA"] %} {% for sem in myvals["userGPA"][year] %}
+  {% if sem[-1] == "1" %} {% set strsem = "1st Sem" %} {% else %} {% set strsem
+  = "2nd Sem" %} {% endif %}
+  <tr>
+    <td>{{"Level " + year[-1] + "00 "}} {{strsem}}</td>
+    <td>{{ myvals["userGPA"][year][sem] |round(4) }}</td>
+  </tr>
+  {% endfor %} {% endfor %}
+</table>
+<br />
+{% if myvals["maxCGPA"] == 0 %} {% set cgpa = 0 %} {% else %} {% set cgpa =
+((myvals["actualCGPA"] / myvals["maxCGPA"] ) * 4.0) | round(4) %} {% endif %}
+<p>
+  Your current CGPA = {{ cgpa }}.
+  <span class="nbspan">
+    NB: Your CGPA is different from FGPA. Your FGPA determines the class you
+    graduate with.
+  </span>
+  <span class="fgpalocation">
+    <a href="#importantinfo">Click Here</a> to view your FGPA.
+  </span>
+</p>
+<br />
+<br />
+<p>
+  The University of Ghana uses a 1:1:2:2 for level 100, 200, 300 and 400
+  respectively. This means level 100 and 200 makes up <sup>1</sup>/<sub>6</sub>
+  each of the total 4.0 FGPA whiles level 300 and 400 also makes up
+  <sup>2</sup>/<sub>6</sub> each of the total 4.0 FGPA. This is illustrated in
+  the table below
+</p>
+
+<table id="FGPA">
+  <thead>
+    <th>Year/Sem</th>
+    <th>Maximum Attainable Points Per Semester</th>
+    <th>Maximum Attainable FGPA As At Current Semester</th>
+  </thead>
+  <tr id="FGPA11">
+    <td>Level 100 1st Sem</td>
+    <td>0.3333</td>
+    <td>0.3333</td>
+  </tr>
+  <tr id="FGPA12">
+    <td>Level 100 2nd Sem</td>
+    <td>0.3333</td>
+    <td>0.6667</td>
+  </tr>
+  <tr id="FGPA21">
+    <td>Level 200 1st Sem</td>
+    <td>0.3333</td>
+    <td>1.000</td>
+  </tr>
+  <tr id="FGPA22">
+    <td>Level 200 2nd Sem</td>
+    <td>0.3333</td>
+    <td>1.3333</td>
+  </tr>
+  <tr id="FGPA31">
+    <td>Level 300 1st Sem</td>
+    <td>0.6667</td>
+    <td>2.0000</td>
+  </tr>
+  <tr id="FGPA32">
+    <td>Level 300 2nd Sem</td>
+    <td>0.6667</td>
+    <td>2.6667</td>
+  </tr>
+  <tr id="FGPA41">
+    <td>Level 400 1st Sem</td>
+    <td>0.6667</td>
+    <td>3.3333</td>
+  </tr>
+  <tr id="FGPA42">
+    <td>Level 400 2nd Sem</td>
+    <td>0.6667</td>
+    <td>4.0000</td>
+  </tr>
+</table>
+<br />
+<br />
+<br />
+<div class="mostimportinfo">
+  <form action="/gpa-and-grade-predictor-results" method="post">
+    <input type="text" name="filledform" id="hidden" value="No" hidden />
+    <input type="text" name="user_id" id="hidden" value={{myvals["user_id"]}}
+    hidden />
+
+    <h5 id="importantinfo">
+      The maximum FGPA you can attain as at level{{" " + myvals["cYear"] + " " +
+      myvals["cSem"] + " is " + myvals["maxCGPA"] | round(4) | string + " "}}
+      out of which you earned {{ myvals["actualCGPA"] | round(4) | string + "
+      and lost " + myvals["lostGPA"] | round(4) | string + ". " }} The remaining
+      FGPA you can earn before completing is {{ myvals["remainingGPA"] |
+      round(4) | string + "." }}.
+    </h5>
+    <h5>
+      Do you have a desired class you want to graduate with? If Yes, select it
+      below to get gpa and grades you must get in order to graduate with that
+      class
+    </h5>
+    <h5 style="text-align: center">
+      <select name="desired-class" id="select-class" required>
+        <option value="" selected disabled hidden>
+          Please Select Desired Class
+        </option>
+        <option value="fclass">First Class</option>
+        <option value="suclass">Second Class (Upper Division)</option>
+        <option value="slclass">Second Class (Lower Division)</option>
+        <option value="tclass">Third Class</option>
+        <option value="pclass">Pass</option>
+      </select>
+    </h5>
+    <div class="submitdiv">
+      <input id="submitbutt" class="btn btn-primary" type="submit" />
+    </div>
+  </form>
+</div>
+
+<br />
+<br />
+<br />
+<h3 style="text-align: center">University of Ghana Degree Classification</h3>
+<table id="degree-classification" class="twoctable">
+  <thead>
+    <th>FGPA</th>
+    <th>Class</th>
+  </thead>
+  <tr>
+    <td>3.60 - 4.00</td>
+    <td>First Class</td>
+  </tr>
+  <tr>
+    <td>3.00- 3.59</td>
+    <td>Second Class (Upper Division)</td>
+  </tr>
+  <tr>
+    <td>2.00 - 2.99</td>
+    <td>Second Class (Lower Division)</td>
+  </tr>
+  <tr>
+    <td>1.50 - 1.99</td>
+    <td>Third Class</td>
+  </tr>
+  <tr>
+    <td>1.00 - 1.49</td>
+    <td>Pass</td>
+  </tr>
+  <tr>
+    <td>0.00 - 0.99</td>
+    <td>Fail (No award)</td>
+  </tr>
+</table>
+
+{% endblock %}

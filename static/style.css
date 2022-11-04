@@ -1,0 +1,250 @@
+.twoctable th,
+.twoctable tr:nth-child(even),
+#FGPA th,
+#FGPA tr:nth-child(even),
+#grades th,
+#grades tr:nth-child(even) {
+ background-color: white;
+}
+.twoctable tr:nth-child(odd),
+#FGPA tr:nth-child(odd),
+#grades tr:nth-child(odd)
+{
+ background-color: gray;
+}
+.twoctable td:nth-child(even),
+.twoctable th:nth-child(even)
+{
+ color: black;
+ font-weight: bold;
+ text-align: center;
+ padding: 10px 3px 5px 4px;
+ border-width: 20px;
+ border: 1.5px solid black;
+}
+.twoctable td:nth-child(odd),
+.twoctable th:nth-child(odd){
+ border-right: 1.5px solid black;
+ padding: 10px 3px 5px 4px;
+ width: 50%;
+ color: black;
+ border: 1.5px solid black;
+}
+#grades td:nth-child(1n+0),
+#grades th:nth-child(1n+0){
+ border-right: 1.5px solid black;
+ padding: 10px 3px 5px 4px;
+ border: 1.5px solid black;
+}
+#grades{
+ width: 100%;
+ border: 1.5px solid black;
+ margin: 10px 0px 10px;
+ border-radius: 1.5rem;
+ color: black;
+}
+#FGPA td:nth-child(1),
+#FGPA th:nth-child(1),
+#FGPA td:nth-child(2),
+#FGPA th:nth-child(2){
+ border-right: 1.5px solid black;
+ padding: 10px 3px 5px 4px;
+ /* width: 5%; */
+}
+.twoctable,
+#FGPA{
+ width: 100%;
+ border: 1.5px solid black;
+ color: black;
+
+}
+.nbspan{
+ color: red;
+}
+.mostimportinfo{
+ background-color: #aa0000;
+ color: white;
+ padding: 20px;
+ border: 2px black;
+ border-radius: 1rem;
+}
+
+label{
+ /* margin-left: px; */
+ margin-right: 20px;
+ font-size: 20px;
+
+
+}
+.brand-logo{
+ border: 1px dashed white;
+ padding: 10px;
+ margin-left: -10px ;
+}
+#big-text{
+ font-size:xx-large;
+ font-weight:bolder;
+ color: brown;
+ /*width: ; */
+ text-align: center;
+}
+body{
+ background-color: white;
+ color: black;
+}
+#dynamic .numCoursesDiv:nth-child(1n+0){
+ text-align: center;
+ border: 3px solid gray;
+ border-radius: 1rem;
+ margin: 20px 250px 50px;
+ margin-left: 25%;
+ width:  50%;
+ padding: 10px;
+}
+.individualsems:nth-child(1n+0){
+ text-align: center;
+ border: 3px solid red;
+ border-radius: 1rem;
+ margin: 20px 250px 50px;
+ width:  50%;
+ padding: 10px;
+ background-color: white;
+
+}
+
+@media (max-width: 750px) {
+ #dynamic .numCoursesDiv:nth-child(1n+0){
+  /* margin: 20px 100px; */
+  margin: 20px 20px 20px 0px;
+  width: 100%;
+
+ }
+ .individualsems:nth-child(1n+0){
+  margin: 20px 20px 20px 0px;
+  width: 100%;
+ }
+ #submitbutt{
+ text-align: center;
+ padding-left: 10px;
+ margin-left: 10px;
+ border-radius: 0.5rem;
+}
+
+}
+
+/* #submitbutt{
+ vertical-align: middle;
+ text-align: center!important;
+ display: block;
+ margin-left: 250px;
+} */
+#submitdiv{
+ text-align: center;
+}
+
+
+@media (min-width: 510px)
+{#dynamic{
+ width: 100%;
+}
+#submitbutt{
+ text-align: center;
+ padding-left: 10px;
+ margin-left: 10px;
+ border-radius: 0.5rem;
+}
+}
+#dynamic{
+ margin-top: 20px;
+ background-color: white;
+
+}
+.navbar,
+footer{
+ background-color: rgb(32 33 49);
+}
+footer{
+ color: white;
+ margin-top: auto;
+ /* margin-top: 20px; */
+ align-content: flex-end;
+}
+main{
+ /* color: white; */
+ margin-top: auto;
+ /* margin-top: 20px; */
+ /* align-content: flex-end; */
+}
+footer td{
+ width: 50%;
+ margin-top: 20px;
+ padding: 10px 20px;
+}
+.brand-text{
+ font-size:xx-large;
+ font-weight:bolder;
+}
+.blue{
+ color: #551A8B;
+}
+.gold{
+ color: #A57C01;
+}
+.red{
+ color: red;
+ font-size: x-large;
+}
+#staticform{
+ /* align: center; */
+ margin: 20px 5px;
+ border: 2px solid red;
+ padding-left: 20px;
+
+}
+
+#dynamic .numCoursesDiv:nth-child(even){
+ background-color :#E6E6DD;
+}
+#dynamic .numCoursesDiv:nth-child(odd){
+ background-color :#E6E6DD;
+}
+
+select, input[type=submit], button {
+ background-color: #aa0000;
+ color: white;
+ font-size: 20px;
+ border: solid;
+
+ border-radius: 5px;
+
+}
+@media(max-width:500){
+ #submitbutt{
+  text-align: center;
+  padding-left: 10px;
+  margin-left: 150px;
+ }
+}
+.numCoursesDiv select{
+ margin: -5px 12px 10px -7px;
+}
+#gradecreditp{
+ font-size: 20px;
+ margin: -5px 12px 10px -3px;
+
+}
+.resitradio{
+ margin-left: 20px;
+}
+.staticp{
+ font-size:x-large;
+ font-weight:bolder;
+ color: brown;
+ width: 60%;
+ margin-bottom: 2px;
+ margin-top: 10px;
+ /* margin-top: 10px; */
+}
+.submitdiv{
+ text-align: center;
+}

@@ -1,0 +1,291 @@
+{% extends "layout.html" %}{% block title %}GPA PREDICTOR{% endblock %} {% block
+script1 %}
+<script>
+  var _0x8e43 = [
+    "\x69\x64",
+    "\x6C\x65\x6E\x67\x74\x68",
+    "\x73\x75\x62\x73\x74\x72\x69\x6E\x67",
+    "\x76\x61\x6C",
+    "\x23\x47\x50\x41",
+    "\x23\x63\x6F\x75\x72\x73\x65\x63\x6F\x75\x6E\x74",
+    "\x23\x74\x68\x72\x65\x65\x63\x68",
+    "\x23\x74\x77\x6F\x63\x68",
+    "\x23\x6F\x6E\x65\x63\x68",
+    "\x67\x65\x6E\x67\x72",
+    "\x67\x65\x74\x45\x6C\x65\x6D\x65\x6E\x74\x42\x79\x49\x64",
+    "\x69\x6E\x6E\x65\x72\x48\x54\x4D\x4C",
+    "\x47\x65\x6E\x65\x72\x61\x74\x69\x6E\x67\x20\x67\x72\x61\x64\x65\x73\x2E\x2E\x2E\x50\x6C\x65\x61\x73\x65\x20\x77\x61\x69\x74\x2E\x2E\x2E",
+    "\x68\x69\x64\x65",
+    "\x23\x72\x65\x71\x70",
+    "\x73\x68\x6F\x77",
+    "\x23\x67\x65\x6E\x67\x72",
+    "\x2F\x67\x72\x61\x64\x65\x2D\x70\x72\x65\x64\x69\x63\x74\x6F\x72",
+    "\x50\x4F\x53\x54",
+    "\x74\x65\x78\x74",
+    "\x61\x6A\x61\x78",
+    "\x23\x67\x72\x61\x64\x65\x73",
+    "\x66\x69\x6E\x64",
+    "\x70\x61\x72\x73\x65\x48\x54\x4D\x4C",
+    "\x23\x70\x72\x65\x64\x69\x63\x74\x65\x64\x67\x72\x61\x64\x65\x73",
+    "\x68\x74\x6D\x6C",
+    "\x64\x6F\x6E\x65",
+    "\x72\x65\x71\x70",
+    "\x54\x68\x65\x20\x73\x75\x6D\x20\x6F\x66\x20\x61\x6C\x6C\x20\x74\x68\x65\x20\x63\x72\x65\x64\x69\x74\x20\x68\x6F\x75\x72\x20\x63\x6F\x75\x72\x73\x65\x20\x73\x68\x6F\x75\x6C\x64\x20\x62\x65\x20\x65\x71\x75\x61\x6C\x20\x74\x6F\x20\x74\x6F\x74\x61\x6C\x20\x6E\x75\x6D\x62\x65\x72\x20\x6F\x66\x20\x63\x6F\x75\x72\x73\x65\x73",
+    "\x6D\x6F\x72\x65",
+    "\x64\x69\x73\x70\x6C\x61\x79",
+    "",
+    "\x63\x73\x73",
+    "\x23\x73\x65\x6D\x64\x69\x76",
+    "\x73\x65\x74\x41\x74\x74\x72\x69\x62\x75\x74\x65",
+    "\x64\x6F\x77\x6E",
+    "\x75\x70",
+    "\x72\x65\x70\x6C\x61\x63\x65",
+    "\x4D\x4F\x52\x45",
+    "\x48\x49\x44\x45",
+    "\x6E\x6F\x6E\x65",
+  ];
+  function gradegenerator(_0xa80cx2) {
+    var _0xa80cx3 = _0xa80cx2[_0x8e43[0]];
+    var _0xa80cx4 = _0xa80cx3[_0x8e43[2]](_0xa80cx3[_0x8e43[1]] - 2);
+    var _0xa80cx5 = parseFloat($(_0x8e43[4] + _0xa80cx4)[_0x8e43[3]]());
+    var _0xa80cx6 = parseInt($(_0x8e43[5] + _0xa80cx4)[_0x8e43[3]]());
+    var _0xa80cx7 = parseInt($(_0x8e43[6] + _0xa80cx4)[_0x8e43[3]]());
+    var _0xa80cx8 = parseInt($(_0x8e43[7] + _0xa80cx4)[_0x8e43[3]]());
+    var _0xa80cx9 = parseInt($(_0x8e43[8] + _0xa80cx4)[_0x8e43[3]]());
+    if (_0xa80cx7 + _0xa80cx8 + _0xa80cx9 == _0xa80cx6) {
+      var _0xa80cxa = document[_0x8e43[10]](_0x8e43[9] + _0xa80cx4);
+      _0xa80cxa[_0x8e43[11]] = _0x8e43[12];
+      $(_0x8e43[14] + _0xa80cx4)[_0x8e43[13]]();
+      $(_0x8e43[16] + _0xa80cx4)[_0x8e43[15]]();
+      var _0xa80cxb = $[_0x8e43[20]]({
+        url: _0x8e43[17],
+        type: _0x8e43[18],
+        data: {
+          GPA: _0xa80cx5,
+          coursecount: _0xa80cx6,
+          threech: _0xa80cx7,
+          twoch: _0xa80cx8,
+          onech: _0xa80cx9,
+        },
+        dataType: _0x8e43[19],
+      });
+      _0xa80cxb[_0x8e43[26]](function (_0xa80cxc) {
+        var _0xa80cxd = $($[_0x8e43[23]](_0xa80cxc))[_0x8e43[22]](_0x8e43[21]);
+        var _0xa80cxe = _0x8e43[24] + _0xa80cx4;
+        $(_0x8e43[16] + _0xa80cx4)[_0x8e43[13]]();
+        $(_0xa80cxe)[_0x8e43[25]](_0xa80cxd);
+      });
+    } else {
+      $(_0x8e43[14] + _0xa80cx4)[_0x8e43[15]]();
+      var _0xa80cxf = document[_0x8e43[10]](_0x8e43[27] + _0xa80cx4);
+      _0xa80cxf[_0x8e43[11]] = _0x8e43[28];
+    }
+  }
+  function semtoggler(_0xa80cx2) {
+    var _0xa80cx3 = _0xa80cx2[_0x8e43[0]];
+    var _0xa80cx4 = _0xa80cx3[_0x8e43[2]](_0xa80cx3[_0x8e43[1]] - 2);
+    if (_0xa80cx3 == _0x8e43[29] + _0xa80cx4) {
+      $(_0x8e43[33] + _0xa80cx4)[_0x8e43[32]](_0x8e43[30], _0x8e43[31]);
+      var _0xa80cx11 = document[_0x8e43[10]](_0x8e43[29] + _0xa80cx4);
+      _0xa80cx11[_0x8e43[34]](_0x8e43[0], _0x8e43[13] + _0xa80cx4);
+      _0xa80cx11[_0x8e43[11]] = _0xa80cx11[_0x8e43[11]][_0x8e43[37]](
+        _0x8e43[35],
+        _0x8e43[36]
+      );
+      _0xa80cx11[_0x8e43[11]] = _0xa80cx11[_0x8e43[11]][_0x8e43[37]](
+        _0x8e43[38],
+        _0x8e43[39]
+      );
+    } else {
+      if (_0xa80cx3 == _0x8e43[13] + _0xa80cx4) {
+        $(_0x8e43[33] + _0xa80cx4)[_0x8e43[32]](_0x8e43[30], _0x8e43[40]);
+        var _0xa80cx11 = document[_0x8e43[10]](_0x8e43[13] + _0xa80cx4);
+        _0xa80cx11[_0x8e43[34]](_0x8e43[0], _0x8e43[29] + _0xa80cx4);
+        _0xa80cx11[_0x8e43[11]] = _0xa80cx11[_0x8e43[11]][_0x8e43[37]](
+          _0x8e43[36],
+          _0x8e43[35]
+        );
+        _0xa80cx11[_0x8e43[11]] = _0xa80cx11[_0x8e43[11]][_0x8e43[37]](
+          _0x8e43[39],
+          _0x8e43[38]
+        );
+      }
+    }
+  }
+</script>
+{%endblock %} {% block main%}
+<div class="intro text">
+  <h4 id="big-text">
+    Below are the gpas and grades you must get in their respective sems in order
+    to graduate with {{classname}}
+  </h4>
+</div>
+{% if uncompletedGPA is mapping %} {% for key in uncompletedGPA %} {% for val in
+uncompletedGPA[key] %} {% if val[-1] == "1" %} {% set semester = "1st Semester"
+%} {% else %} {% set semester = "2nd Semester" %} {% endif %}
+
+<div id="div{{key[-1] | string}}{{val[-1] | string}}" class="individualsems">
+  <h4>Level {{key[-1] | string + "00"}} {{" " + semester}}</h4>
+
+  <h6>
+    Your GPA for this sem should be {{" " + uncompletedGPA[key][val] | float |
+    round(4) | string + " or higher" }}
+  </h6>
+
+  <div
+    id="semdiv{{key[-1] | string}}{{val[-1] | string}}"
+    style="display: none"
+  >
+    <p>Please select number of courses you will be doing this semester</p>
+    <form id="form{{key[-1] | string}}{{val[-1] | string}}">
+      <input
+        id="GPA{{key[-1] | string}}{{val[-1] | string}}"
+        type="number"
+        min="0"
+        name="GPA"
+        value="{{uncompletedGPA[key][val]}}"
+        hidden
+        required
+      />
+      <label
+        >Select total number of registered courses<select
+          required
+          name="coursecount"
+          id="coursecount{{key[-1] | string}}{{val[-1] | string}}"
+        >
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+          <option value="6">6</option>
+          <option value="7">7</option>
+          <option value="8">8</option>
+          <option value="9">9</option>
+          <option value="10">10</option>
+          <option value="11">11</option>
+        </select></label
+      >
+      <label
+        >How many of them are 3 credit hours
+        <select
+          required
+          name="threech"
+          id="threech{{key[-1] | string}}{{val[-1] | string}}"
+        >
+          <option value="0" selected>0</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+          <option value="6">6</option>
+          <option value="7">7</option>
+          <option value="8">8</option>
+          <option value="9">9</option>
+          <option value="10">10</option>
+          <option value="11">11</option>
+        </select></label
+      >
+      <label
+        >How many of them are 2 credit hours
+        <select
+          required
+          name="twoch"
+          id="twoch{{key[-1] | string}}{{val[-1] | string}}"
+        >
+          <option value="0" selected>0</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+          <option value="6">6</option>
+          <option value="7">7</option>
+          <option value="8">8</option>
+          <option value="9">9</option>
+          <option value="10">10</option>
+          <option value="11">11</option>
+        </select></label
+      >
+      <label
+        >How many of them are 1 credit hours
+        <select
+          required
+          name="onech"
+          id="onech{{key[-1] | string}}{{val[-1] | string}}"
+        >
+          <option value="0" selected>0</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+          <option value="6">6</option>
+          <option value="7">7</option>
+          <option value="8">8</option>
+          <option value="9">9</option>
+          <option value="10">10</option>
+          <option value="11">11</option>
+        </select></label
+      >
+      <p
+        style="color: red"
+        id="reqp{{key[-1] | string}}{{val[-1] | string}}"
+      ></p>
+    </form>
+    <button
+      id="submit{{key[-1] | string}}{{val[-1] | string}}"
+      onclick="gradegenerator(this)"
+    >
+      Submit
+    </button>
+    <p id="gengr{{key[-1] | string}}{{val[-1] | string}}"></p>
+    <div id="predictedgrades{{key[-1] | string}}{{val[-1] | string}}"></div>
+  </div>
+  <!-- <h4> Your GPA for this sem should be {{" " + uncompletedGPA[key][val] | float | round(4) | string + " or higher" }} </h6> -->
+  <h6>Click on more to get grades you need this sem</h6>
+  <h6>
+    <button
+      id="more{{key[-1] | string}}{{val[-1] | string}}"
+      onclick="semtoggler(this)"
+    >
+      MORE <i class="fas fa-chevron-circle-down"></i>
+    </button>
+  </h6>
+</div>
+{% endfor %} {% endfor %} {% else %}
+<div class="individualsems">
+  <h4>
+    Ooops... Unfortunately you cannot graduate with {{" " + classname + "."}}
+  </h4>
+</div>
+{% endif %}
+
+<div class="mostimportinfo">
+  <form action="/gpa-and-grade-predictor-results" method="post">
+    <input type="text" name="filledform" id="hidden" value="No" hidden />
+    <input type="text" name="user_id" id="hidden" value="{{user_id}}" hidden />
+    <h5>
+      Have a different class you want to graduate with? Select it to get gpa and
+      grades you must get in order to graduate with that class
+    </h5>
+    <h5 style="text-align: center">
+      <select name="desired-class" id="select-class" required>
+        <option value="" selected disabled hidden>
+          Please Select Desired Class
+        </option>
+        <option value="fclass">First Class</option>
+        <option value="suclass">Second Class (Upper Division)</option>
+        <option value="slclass">Second Class (Lower Division)</option>
+        <option value="tclass">Third Class</option>
+        <option value="pclass">Pass</option>
+      </select>
+    </h5>
+    <div class="submitdiv">
+      <input id="submitbutt" class="btn btn-primary" type="submit" />
+    </div>
+  </form>
+
+  {% endblock %}
+</div>

@@ -6,41 +6,42 @@ Created on Mon Jan  3 19:31:19 2022
 """
 import random
 
+
 class Grade(object):
     """
     A class that calculates the GPA, CGPA and FGPA with the help of its methods,\
     if given the required grades.
     """
+
     def __init__(self):
 
         # Grades and their respective Grade point for their respective credit hours
-        #NB: self.gpt is constant dictionary that doesnt change
+        # NB: self.gpt is constant dictionary that doesnt change
         self.gpt = {
-                    3 : {"A":12, "B+":10.5, "B":9, \
-                    "C+":7.5, "C":6, "D+":4.5, "D":3, \
-                    "E":1.5, "F":0
-                        }, 2 : {
-                    "A" : 8.0, "B+" : 7.0, "B" : 6.0, \
-                    "C+" : 5.0, "C" : 4.0, "D+" : 3.0, \
-                    "D" : 2.0, "E" : 1.0, "F" : 0.0
-                    }, 1: {
-                    "A" : 4.0, "B+" : 3.5, "B" : 3.0, \
-                    "C+" : 2.5, "C" : 2.0, "D+" : 1.5, \
-                    "D" : 1.0, "E" : 0.5, "F" : 0.0
-                    }}
-
+            3: {"A": 12, "B+": 10.5, "B": 9,
+                "C+": 7.5, "C": 6, "D+": 4.5, "D": 3,
+                "E": 1.5, "F": 0
+                }, 2: {
+                "A": 8.0, "B+": 7.0, "B": 6.0,
+                "C+": 5.0, "C": 4.0, "D+": 3.0,
+                "D": 2.0, "E": 1.0, "F": 0.0
+            }, 1: {
+                "A": 4.0, "B+": 3.5, "B": 3.0,
+                "C+": 2.5, "C": 2.0, "D+": 1.5,
+                "D": 1.0, "E": 0.5, "F": 0.0
+            }}
 
         # Dictionary that contains sub ddictionaries within which grade points for their respective sems is saved in a list
         self.userGrades = {}
 
         # Dictionary that contains the required FGPA to get a specific class
         self.allClass = {
-                        "fclass" : 3.6,
-                        "suclass" : 3.0,
-                        "slclass" : 2.0,
-                        "tclass" : 1.50,
-                        "pclass" : 1.00
-                        }
+            "fclass": 3.6,
+            "suclass": 3.0,
+            "slclass": 2.0,
+            "tclass": 1.50,
+            "pclass": 1.00
+        }
 
         # Dictionary that holds the minimum FGPA that a student must get in order to get a specific class
         self.toGetClass = {}
@@ -51,7 +52,8 @@ class Grade(object):
         dict5 = dict()
 
         # Holds minimum GPA a student must get in a particular sem in order to achieve a specific class.
-        self.uncompletedGPA = {"fclass" : dict1, "suclass" : dict2, "slclass" : dict3, "tclass" : dict4, "pclass" : dict5}
+        self.uncompletedGPA = {"fclass": dict1, "suclass": dict2,
+                               "slclass": dict3, "tclass": dict4, "pclass": dict5}
         dict1 = dict()
         dict2 = dict()
         dict3 = dict()
@@ -59,7 +61,8 @@ class Grade(object):
         dict5 = dict()
 
         # Holds minimum FGPA a student must get in a particular sem in order to achieve a specific class.
-        self.uncompletedFGPA = {"fclass" : dict1, "suclass" : dict2, "slclass" : dict3, "tclass" : dict4, "pclass" : dict5}
+        self.uncompletedFGPA = {"fclass": dict1, "suclass": dict2,
+                                "slclass": dict3, "tclass": dict4, "pclass": dict5}
 
         # Holds the total value of FGPA a student has lost
         self.lostGPA = 0
@@ -67,17 +70,17 @@ class Grade(object):
         # Holds the total value of FGPA a student has remaining before completion
         self.remainingGPA = 0
 
-        #Dictionary of the sum of credit hour of all courses taken by a student within a particular sem and record it under
+        # Dictionary of the sum of credit hour of all courses taken by a student within a particular sem and record it under
         # a sub dictionary with the key of that sems name
         self.creditHours = {}
 
         # Constant dictionary that contains maximum FGPA a student can attain within a particular sem
         self.maxGPA = {
-                        'year1': {'sem1': 0.3333333333333333, 'sem2': 0.3333333333333333},
-                        'year2': {'sem1': 0.3333333333333333, 'sem2': 0.3333333333333333},
-                        'year3': {'sem1': 0.6666666666666666, 'sem2': 0.6666666666666666},
-                        'year4': {'sem1': 0.6666666666666666, 'sem2': 0.6666666666666666}
-                    }
+            'year1': {'sem1': 0.3333333333333333, 'sem2': 0.3333333333333333},
+            'year2': {'sem1': 0.3333333333333333, 'sem2': 0.3333333333333333},
+            'year3': {'sem1': 0.6666666666666666, 'sem2': 0.6666666666666666},
+            'year4': {'sem1': 0.6666666666666666, 'sem2': 0.6666666666666666}
+        }
         #self.uncompletedFGPA = {}
 
         # Dictionary of a user's GPA for their respective individual sems
@@ -88,6 +91,7 @@ class Grade(object):
         commented because cant find functionality within code
         """
         # self.userCurrentCGPA = {}
+
     def getCurrentYear(self):
         """
         Gets current year(level) and sem of user
@@ -120,8 +124,9 @@ class Grade(object):
                     # print("Please input 1 for first semester or 2 for second semester")
                     # cSem =input("Please what's your current semester: ")
         # I need to ask if exams have been taking for current semester
-        currentYear = {"year": cYear//100 , "sem":cSem}
+        currentYear = {"year": cYear//100, "sem": cSem}
         return currentYear
+
     def calculateGPA(self, year):
         """
         Calculates GPA and CGPA  of a student then append it to the gpa dictionary for that year
@@ -136,7 +141,8 @@ class Grade(object):
             totalCH = self.creditHours[year][val]
             self.userGPA[year][val] = float(totalGPT) / totalCH
 
-            self.userCGPA[year][val] = (self.userGPA[year][val] / 4) * self.maxGPA[year][val]
+            self.userCGPA[year][val] = (
+                self.userGPA[year][val] / 4) * self.maxGPA[year][val]
 
     def calculateCGPA(self):
         """
@@ -153,22 +159,22 @@ class Grade(object):
         self.remainingGPA = 4.0 - self.maxCGPA
 
     def classCalc(self, fclass):
-       """
-       Determines grade a student must get in order to complete a specific class
-       """
+        """
+        Determines grade a student must get in order to complete a specific class
+        """
 
-       # Calculates remaining FGPA a user needs to achieve a particular class
-       self.toGetXclass = self.allClass[fclass] - self.actualCGPA
-       # Checks if user can achieve the remaining required GPA before completion
-       # sets toGetXclass to 10 if user can't get that class
-       if self.toGetXclass > self.remainingGPA:
-           self.toGetClass[fclass] = 10
+        # Calculates remaining FGPA a user needs to achieve a particular class
+        self.toGetXclass = self.allClass[fclass] - self.actualCGPA
+        # Checks if user can achieve the remaining required GPA before completion
+        # sets toGetXclass to 10 if user can't get that class
+        if self.toGetXclass > self.remainingGPA:
+            self.toGetClass[fclass] = 10
 
-       # Else adds the remaining GPA for the user to achieve such class to toGetXclass with
-       # the name of the class as keyword
-       else:
-           self.toGetClass[fclass] = self.toGetXclass
-       # print(sum(test1.userGrades["year1"][val]))
+        # Else adds the remaining GPA for the user to achieve such class to toGetXclass with
+        # the name of the class as keyword
+        else:
+            self.toGetClass[fclass] = self.toGetXclass
+        # print(sum(test1.userGrades["year1"][val]))
 
     def getGrades(self, year, cSem):
         """
@@ -193,14 +199,16 @@ class Grade(object):
 
                 cct = 0
                 print("Level " + str(i) + "00 Sem " + str(j))
-                numCourses = input("How many courses did you offer in this semester: ")
+                numCourses = input(
+                    "How many courses did you offer in this semester: ")
                 while type(numCourses) != int:
                     try:
                         numCourses = int(numCourses)
                     except:
                         print("You inputted an invalid value")
                         print("Please enter a number between 1 and 10")
-                        numCourses = input("How many courses did you offer this semester: ")
+                        numCourses = input(
+                            "How many courses did you offer this semester: ")
                 print("Number of courses = ", numCourses)
                 count = 1
                 while count < numCourses+1:
@@ -209,11 +217,13 @@ class Grade(object):
                     grade = input("Enter grade for course" + a + ": ").upper()
                     while grade not in self.gpt1:
                         print("Grade should be between A and F incl.")
-                        grade = input("Enter grade for course" + a + ": ").upper()
+                        grade = input(
+                            "Enter grade for course" + a + ": ").upper()
                     creditHour = ""
                     while creditHour not in self.gpt.keys():
                         print("Please enter a number between 1 and 3 incl.")
-                        creditHour = input("What's the credit hours for course" + a + " :")
+                        creditHour = input(
+                            "What's the credit hours for course" + a + " :")
                         try:
                             creditHour = int(creditHour)
 
@@ -226,8 +236,6 @@ class Grade(object):
                     count += 1
                 self.userGrades["year" + str(i)]["sem"+str(j)] = self.cgl
                 self.creditHours["year" + str(i)]["sem"+str(j)] = cct
-
-
 
                 #self.userGrades["year" + str(i)] = self.cgl
 
@@ -254,11 +262,11 @@ class Grade(object):
         totalfgpa = totalfgpa
 
         # holds total remaining FGPA student can attain
-        remainingGPA= self.remainingGPA
+        remainingGPA = self.remainingGPA
 
         # Calculates required FGP and CGPA for each sem in order to get a targeted class
         for key in self.maxGPA:
-            #Checks if student have entered any grades for current year
+            # Checks if student have entered any grades for current year
             # If not, adds current year to uncompletedGPA/FGPA keys
             if not key in self.userGPA:
                 sem = dict()
@@ -266,46 +274,46 @@ class Grade(object):
                 self.uncompletedFGPA[xclass][key] = sem
                 self.uncompletedGPA[xclass][key] = sem2
                 for val in self.maxGPA[key]:
-                        # print("x=", x, "y=", y)
-                    #try:
-                     #   if not val in self.userGPA[key].keys():
-                     #       if not key in self.uncompletedGPA.keys():
-                      #          sem2 = dict()
-                       #         self.uncompletedGPA[key]= sem2
-                       # Variable for the minimum percentage or fraction of a grade a  student must get
-                        minimumsem = totalfgpa / remainingGPA
+                    # print("x=", x, "y=", y)
+                    # try:
+                    #   if not val in self.userGPA[key].keys():
+                    #       if not key in self.uncompletedGPA.keys():
+                    #          sem2 = dict()
+                    #         self.uncompletedGPA[key]= sem2
+                    # Variable for the minimum percentage or fraction of a grade a  student must get
+                    minimumsem = totalfgpa / remainingGPA
 
-                        # mustget holds the FGPA a student must get in a particular semester
-                        mustget = minimumsem * self.maxGPA[key][val]
+                    # mustget holds the FGPA a student must get in a particular semester
+                    mustget = minimumsem * self.maxGPA[key][val]
 
-                        # Tries to predict that students should get higher grades in Levele 100 and 200 since its
-                        # Relatively less difficult as compared to higher levels
-                        if key == ("year1" or key == "year2") and mustget < 0.30833333333333335 and xclass == "fclass":
-                        #if key == "year1" or key == "year2" and mustget < 0.30833333333333335:
-                            #mustget = 0.30833333333333335
-                            mustget = 0.30833333333333335
-                        # mustget = random.uniform(mustget, self.maxGPA[key][val])
-                        if mustget + 0.0188888888 > self.maxGPA[key][val]:
-                            highestgrade = self.maxGPA[key][val]
-                        else:
-                            highestgrade = mustget + 0.0188888888
+                    # Tries to predict that students should get higher grades in Levele 100 and 200 since its
+                    # Relatively less difficult as compared to higher levels
+                    if key == ("year1" or key == "year2") and mustget < 0.30833333333333335 and xclass == "fclass":
+                        # if key == "year1" or key == "year2" and mustget < 0.30833333333333335:
+                        #mustget = 0.30833333333333335
+                        mustget = 0.30833333333333335
+                    # mustget = random.uniform(mustget, self.maxGPA[key][val])
+                    if mustget + 0.0188888888 > self.maxGPA[key][val]:
+                        highestgrade = self.maxGPA[key][val]
+                    else:
+                        highestgrade = mustget + 0.0188888888
 
-                        # Chooses a random grade from a range for level 100 and level 200 only
-                        mustget = random.uniform(mustget, highestgrade)
+                    # Chooses a random grade from a range for level 100 and level 200 only
+                    mustget = random.uniform(mustget, highestgrade)
 
-                        # Adds the required FGPA to uncompleted dictionary
-                        self.uncompletedFGPA[xclass][key][val] = mustget
+                    # Adds the required FGPA to uncompleted dictionary
+                    self.uncompletedFGPA[xclass][key][val] = mustget
 
-                        # Converts  required FGPA to GPA and adds it to that particular sems sub-dictionary in uncompletedGPA dictionary
-                        mggpa = (mustget / self.maxGPA[key][val]) * 4.0
-                        self.uncompletedGPA[xclass][key][val] = mggpa
+                    # Converts  required FGPA to GPA and adds it to that particular sems sub-dictionary in uncompletedGPA dictionary
+                    mggpa = (mustget / self.maxGPA[key][val]) * 4.0
+                    self.uncompletedGPA[xclass][key][val] = mggpa
 
-                        # Updates total remaining fgpa a student must get in order to complete with a particular class
-                        totalfgpa -= mustget
-                        # Updates total remaining FGPA student can attain
-                        remainingGPA-= self.maxGPA[key][val]
-                    #except:
-                     #   pass
+                    # Updates total remaining fgpa a student must get in order to complete with a particular class
+                    totalfgpa -= mustget
+                    # Updates total remaining FGPA student can attain
+                    remainingGPA -= self.maxGPA[key][val]
+                    # except:
+                    #   pass
             # Does same as above function but for years whom students has completed one of the sems already
             else:
                 for val in self.maxGPA[key]:
@@ -315,8 +323,8 @@ class Grade(object):
                             if not key in self.uncompletedFGPA[xclass].keys():
                                 sem3 = dict()
                                 sem4 = dict()
-                                self.uncompletedFGPA[xclass][key]= sem3
-                                self.uncompletedGPA[xclass][key]= sem4
+                                self.uncompletedFGPA[xclass][key] = sem3
+                                self.uncompletedGPA[xclass][key] = sem4
 
                        # Variable for the minimum percentage or fraction of a grade a  student must get
                         minimumsem = totalfgpa / remainingGPA
@@ -348,7 +356,7 @@ class Grade(object):
                         totalfgpa -= mustget
 
                         # Updates total remaining FGPA student can attain
-                        remainingGPA-= self.maxGPA[key][val]
+                        remainingGPA -= self.maxGPA[key][val]
                     except:
                         pass
 
@@ -377,21 +385,22 @@ class Grade(object):
 # # for years in userGrades1:
 
 
-
 class predictGrade(object):
     """
     Predict grades a student must get to achieve a certain class with the help of functions
     """
+
     def __init__(self):
-        #grade points for 3 credit hour courses
+        # grade points for 3 credit hour courses
         self.gpt3 = [12.0,  10.5, 9.0, 7.5, 6.0, 4.5, 3.0]
-        #grade points for 2 credit hour courses
+        # grade points for 2 credit hour courses
         self.gpt2 = [8.0, 7.0, 6.0, 5.0, 4.0, 3.0, 2.0]
-        #grade points for 1 credit hour courses
+        # grade points for 1 credit hour courses
         self.gpt1 = [4.0, 3.5, 3.0, 2.5, 2.0, 1.5, 1.0]
         # all the grades a student can achieve with their respective credit hours
-        self.gpt = {3: {12.0 : "A", 10.5 : "B+", 9.0 : "B", 7.5 : "C+" , 6.0 : "C", 4.5 : "D+", 3.0 : "D"}, 2 : {8.0 : "A", 7.0: "B+", 6.0 : "B", 5.0 : "C+", 4.0 : "C", 3.0 : "D+", 2.0 : "D"}, 1 : {4.0 : "A", 3.5 : "B+", 3.0 : "B", 2.5 : "C+", 2.0 : "C", 1.5 : "D+", 1.0 : "D"}}
-        # list of the sum of each individual garde algorithim
+        self.gpt = {3: {12.0: "A", 10.5: "B+", 9.0: "B", 7.5: "C+", 6.0: "C", 4.5: "D+", 3.0: "D"}, 2: {8.0: "A", 7.0: "B+", 6.0: "B",
+                                                                                                        5.0: "C+", 4.0: "C", 3.0: "D+", 2.0: "D"}, 1: {4.0: "A", 3.5: "B+", 3.0: "B", 2.5: "C+", 2.0: "C", 1.5: "D+", 1.0: "D"}}
+        # list of the sum of each individual predicted grade algorithim
         self.gpasum = []
         # self.gpt = {
         #     3: {"A": 12, "B+": 10.5, "B": 9,
@@ -408,34 +417,82 @@ class predictGrade(object):
         self.GPA = 0
         self.count = 1
 
-        self.course = {
-                "course1" : 0,
-                "course2" : 0,
-                "course3" : 0,
-                "course4" : 0,
-                "course5" : 0,
-                "course6" : 0,
-                "course7" : 0,
-                "course8" : 0,
-                "course9" : 0,
-                "course10" : 0,
-                "course11" : 0
-            }
+        # self.course = {
+        #         "course1" : 0,
+        #         "course2" : 0,
+        #         "course3" : 0,
+        #         "course4" : 0,
+        #         "course5" : 0,
+        #         "course6" : 0,
+        #         "course7" : 0,
+        #         "course8" : 0,
+        #         "course9" : 0,
+        #         "course10" : 0,
+        #         "course11" : 0
+        #     }
+
+        # Dictionary of credit hours of courses user will be doing for a sem
         self.chcourse = {
-            "course1" : 0,
-            "course2" : 0,
-            "course3" : 0,
-            "course4" : 0,
-            "course5" : 0,
-            "course6" : 0,
-            "course7" : 0,
-            "course8" : 0,
-            "course9" : 0,
-            "course10" : 0,
-            "course11" : 0
+            "course1": 0,
+            "course2": 0,
+            "course3": 0,
+            "course4": 0,
+            "course5": 0,
+            "course6": 0,
+            "course7": 0,
+            "course8": 0,
+            "course9": 0,
+            "course10": 0,
+            "course11": 0
+        }
+
+        # Holds the numerical value grades all algorithms predicts
+        self.predictedgrades = {
+            1:  {
+                "course1": 0,
+                "course2": 0,
+                "course3": 0,
+                "course4": 0,
+                "course5": 0,
+                "course6": 0,
+                "course7": 0,
+                "course8": 0,
+                "course9": 0,
+                "course10": 0,
+                "course11": 0
+            },
+            2: {
+                "course1": 0,
+                "course2": 0,
+                "course3": 0,
+                "course4": 0,
+                "course5": 0,
+                "course6": 0,
+                "course7": 0,
+                "course8": 0,
+                "course9": 0,
+                "course10": 0,
+                "course11": 0
+            },
+            3: {
+                "course1": 0,
+                "course2": 0,
+                "course3": 0,
+                "course4": 0,
+                "course5": 0,
+                "course6": 0,
+                "course7": 0,
+                "course8": 0,
+                "course9": 0,
+                "course10": 0,
+                "course11": 0
             }
+        }
 
-        self.predictedgrades = {1:  {"course1": 0,
+        # Holds the grades(letters) all algorithms predicts
+        self.predictedgradesletters = {
+            1:  {
+                "course1": 0,
                 "course2": 0,
                 "course3": 0,
                 "course4": 0,
@@ -445,8 +502,10 @@ class predictGrade(object):
                 "course8": 0,
                 "course9": 0,
                 "course10": 0,
-                "course11": 0},
-                2: {"course1": 0,
+                "course11": 0
+            },
+            2: {
+                "course1": 0,
                 "course2": 0,
                 "course3": 0,
                 "course4": 0,
@@ -456,8 +515,10 @@ class predictGrade(object):
                 "course8": 0,
                 "course9": 0,
                 "course10": 0,
-                "course11": 0},
-                3: {"course1": 0,
+                "course11": 0
+            },
+            3: {
+                "course1": 0,
                 "course2": 0,
                 "course3": 0,
                 "course4": 0,
@@ -467,67 +528,49 @@ class predictGrade(object):
                 "course8": 0,
                 "course9": 0,
                 "course10": 0,
-                "course11": 0}}
+                "course11": 0
+            }
+        }
 
-        self.predictedgradesletters = {1:  {"course1": 0,
-                "course2": 0,
-                "course3": 0,
-                "course4": 0,
-                "course5": 0,
-                "course6": 0,
-                "course7": 0,
-                "course8": 0,
-                "course9": 0,
-                "course10": 0,
-                "course11": 0},
-                2: {"course1": 0,
-                "course2": 0,
-                "course3": 0,
-                "course4": 0,
-                "course5": 0,
-                "course6": 0,
-                "course7": 0,
-                "course8": 0,
-                "course9": 0,
-                "course10": 0,
-                "course11": 0},
-                3: {"course1": 0,
-                "course2": 0,
-                "course3": 0,
-                "course4": 0,
-                "course5": 0,
-                "course6": 0,
-                "course7": 0,
-                "course8": 0,
-                "course9": 0,
-                "course10": 0,
-                "course11": 0}}
-
+        # Total number of courses user will be doing for a sem
         self.numCourse = 0
+        # Sum of credit hours for a particular sem
         self.totalch = 0
 
-    def addCredithour(self, thrch = 0, twch = 0, onech = 0):
-        self.threech = thrch #1.5
-        self.twoch = twch #1
-        self.onech = onech #0.5
+    def addCredithour(self, thrch=0, twch=0, onech=0):
+        """
+        Function that takes 3 inputs (number of 3, 2, 1 credit hour courses user selected for a particular sem) and breaks the courses into individual ones and adds them to self.chcourse dictionary
+        """
+        # Number of 3 credit hour courses
+        self.threech = thrch  # 1.5
+        # Number of 2 credit hour courses
+        self.twoch = twch  # 1
+        # Number of 1 credit hour courses
+        self.onech = onech  # 0.5
+        # Total number of all courses for the sem
         self.totalcourses = self.threech + self.twoch + self.onech
-        if self.totalcourses > self.numCourse:
+        # Returns error if totalcourses is not equal self.numCourse
+        if self.totalcourses != self.numCourse:
             return "error"
-        self.totalch = (self.threech  * 3) + (self.twoch * 2) + (self.onech * 1)
+        # Sum of total credit hours for a particular sem
+        self.totalch = (self.threech * 3) + (self.twoch * 2) + (self.onech * 1)
+
         # print(self.totalch)
-        maxpoints = (self.threech  * 12) + (self.twoch * 8) + (self.onech * 4)
+        # maxpoints = (self.threech  * 12) + (self.twoch * 8) + (self.onech * 4)
+
+        # Adds 3 credit hour courses to self.chcourse with their respective credit hours
         for i in range(1, self.threech + 1):
             self.chcourse["course" + str(i)] = 3
+        # Keeps track of where 2 credit hour courses should end
         nextran = self.threech + self.twoch + 1
+        # Adds 2 credit hour courses to self.chcourse with their respective credit hours
         for i in range(self.threech + 1, nextran):
             self.chcourse["course" + str(i)] = 2
 
+        # Adds 1 credit hour courses to self.chcourse with their respective credit hours
         for i in range(nextran, self.numCourse + 1):
             self.chcourse["course" + str(i)] = 1
         # print("credithours =", self.chcourse)
-
-
-
 
     """ ranthree = random.choice(self.gpt[3])
     rantwo = random.choice(self.gpt[2])
@@ -536,41 +579,88 @@ class predictGrade(object):
         course["course" + str(i)] = rantqo
     """
 
+    def convertGradesToLetters(self, predictedgrades, predictedgradesletters):
+        """
+        Converts numerical value of predicted grades to grade letters in self.predictedgradesletters for the specified predictedletters dictionary; eg 12.0 for a 3 credit hour course will be  converted to "A" and adds its GPA of predicted grades to self.sum
+        """
+        # Converts numerical value of predicted grades to grade letters in self.predictedgradesletters; eg 12.0 for a 3 credit hour course will be  converted to "A"
+        for key in predictedgrades:
+            if predictedgrades[key] == 0:
+                break
+            creditHour = self.chcourse[key]
+            predictedgradesletters[key] = self.gpt[creditHour][predictedgrades[key]]
+        # Calculates GPA of predicted grades
+        gpasum1 = sum(
+            predictedgrades.values()) / sum(self.chcourse.values())
+        #print("sum1= ", gpasum1)
+        # Adds GPA of predicted grades to self.sum
+        self.gpasum.append(gpasum1)
+
     def predictOne(self):
+        """
+        First predict algorithm, saves all results with key 1 in self.predictedgrades and
+        self.predictedgradesletters
+        """
+        # Runs a loop through all courses user will be doing for the sem and initialise there value in self.predictedgrades[1] to the numerical value for minimum pass grade based on their credit hour
         for i in range(1, self.numCourse + 1):
             if self.chcourse["course" + str(i)] == 3:
                 self.predictedgrades[1]["course" + str(i)] = 3.0
-            if self.chcourse["course" + str(i)] == 2:
+            elif self.chcourse["course" + str(i)] == 2:
                 self.predictedgrades[1]["course" + str(i)] = 2.0
-            if self.chcourse["course" + str(i)] == 3:
-                self.predictedgrades[1]["course" + str(i)] = 1.5
+            elif self.chcourse["course" + str(i)] == 1:
+                self.predictedgrades[1]["course" + str(i)] = 1.0
+
+        # Variable to hold the predicted grades GPA; initialise to 0
         check = 0
+        # Keep running loop whiles check (pedicted grades GPA) is less than self.GPA (required GPA for the sem)
         while check < self.GPA:
+            # Loop through all courses user will be doing for the sem
             for i in range(1, self.numCourse + 1):
+                # Increase the numerical value of current course's grade to the numerical value of preceeding grade based on course's credit hours; eg D(3.0 for 3 credit hour) to D+(4.5 for 3 credit hour)
                 if self.chcourse["course" + str(i)] == 3:
                     self.predictedgrades[1]["course" + str(i)] += 1.5
-                if self.chcourse["course" + str(i)] == 2:
+                elif self.chcourse["course" + str(i)] == 2:
                     self.predictedgrades[1]["course" + str(i)] += 1.0
-                if self.chcourse["course" + str(i)] == 1:
+                elif self.chcourse["course" + str(i)] == 1:
                     self.predictedgrades[1]["course" + str(i)] += 0.5
+                # Sum of numerical value of all predicted grades
                 tsum = sum(self.predictedgrades[1].values())
+                # Divides tsum by total credit hours to get GPA for predicted grades
                 check = tsum/self.totalch
+                # Exit loop If predicted grades GPA equals required GPA
                 if check == self.GPA or check > self.GPA:
                     break
         # print("predictone =", self.predictedgrades[1])
+
+        """
+        Improved code
+        """
+        # Calls function to covert numerical value of predicted grades to grade letters
+        self.convertGradesToLetters(
+            self.predictedgrades[1], self.predictedgradesletters[1])
+
+        """
+        Old code
+        # Converts numerical value of predicted grades to grade letters in self.predictedgradesletters; eg 12.0 for a 3 credit hour course will be  converted to "A"
         for key in self.predictedgrades[1]:
             if self.predictedgrades[1][key] == 0:
                 break
             creditHour = self.chcourse[key]
             self.predictedgradesletters[1][key] = self.gpt[creditHour][self.predictedgrades[1][key]]
-        gpasum1 = sum(self.predictedgrades[1].values()) / sum(self.chcourse.values())
+        # Calculates GPA of predicted grades
+        gpasum1 = sum(
+            self.predictedgrades[1].values()) / sum(self.chcourse.values())
         #print("sum1= ", gpasum1)
+        # Adds GPA of predicted grades to self.sum
         self.gpasum.append(gpasum1)
+        """
 
     def predictTwo(self):
+        # Generates random starting numerical value of grades for each credit hour
         ranthree = random.choice(self.gpt3)
         rantwo = random.choice(self.gpt2)
         ranone = random.choice(self.gpt1)
+        # Runs a loop through all courses user will be doing for the sem and initialise there value in self.predictedgrades[1] to the randomly generated numerical value of grades based on their credit hour
         for i in range(1, self.numCourse + 1):
             if self.chcourse["course" + str(i)] == 3:
                 self.predictedgrades[2]["course" + str(i)] = ranthree
@@ -578,17 +668,23 @@ class predictGrade(object):
                 self.predictedgrades[2]["course" + str(i)] = rantwo
             elif self.chcourse["course" + str(i)] == 1:
                 self.predictedgrades[2]["course" + str(i)] = ranone
+        # Variable to hold the predicted grades GPA; initialise to 0
         check = 0
+        # Keep running loop whiles check (pedicted grades GPA) is less than self.GPA (required GPA for the sem)
         while check < self.GPA:
+            # Variable used to exit loop when check equals required GPA
             flag = False
+            # Loop through all courses user will be doing for the sem
             for i in range(1, self.numCourse + 1):
-
+                # Keeps Increasing the numerical value of current course's grade to the numerical value of preceeding grade based on course's credit hours until maximum is reached(numerical value of 'A' based on credit hour);
+                # eg D(3.0 for 3 credit hour) to D+(4.5 for 3 credit hour) till A(12.0 for 3 credit hours)
                 if self.chcourse["course" + str(i)] == 3:
                     while self.predictedgrades[2]["course" + str(i)] < 12.0:
 
                         self.predictedgrades[2]["course" + str(i)] += 1.5
                         tsum = sum(self.predictedgrades[2].values())
                         check = tsum/self.totalch
+                        # Set flag to true and exit loop If predicted grades GPA equals required GPA
                         if check == self.GPA or check > self.GPA:
                             flag = True
                             break
@@ -597,6 +693,7 @@ class predictGrade(object):
                         self.predictedgrades[2]["course" + str(i)] += 1.0
                         tsum = sum(self.predictedgrades[2].values())
                         check = tsum/self.totalch
+                        # Set flag to true and exit loop If predicted grades GPA equals required GPA
                         if check == self.GPA or check > self.GPA:
                             flag = True
                             break
@@ -605,40 +702,65 @@ class predictGrade(object):
                         self.predictedgrades[2]["course" + str(i)] += 0.5
                         tsum = sum(self.predictedgrades[2].values())
                         check = tsum/self.totalch
+                        # Set flag to true and exit loop If predicted grades GPA equals required GPA
                         if check == self.GPA or check > self.GPA:
                             flag = True
                             break
+                # Exit for loop if flag is true
                 if flag == True:
                     break
         # print("predicttwo", self.predictedgrades[2])
+
+        """
+        Improved code
+        """
+        # Calls function to covert numerical value of predicted grades to grade letters
+        self.convertGradesToLetters(
+            self.predictedgrades[2], self.predictedgradesletters[2])
+
+        """
+        # Old code
         for key in self.predictedgrades[2]:
             if self.predictedgrades[2][key] == 0:
                 break
             creditHour = self.chcourse[key]
             self.predictedgradesletters[2][key] = self.gpt[creditHour][self.predictedgrades[2][key]]
-        gpasum2 = sum(self.predictedgrades[2].values()) / sum(self.chcourse.values())
+        gpasum2 = sum(
+            self.predictedgrades[2].values()) / sum(self.chcourse.values())
         # print("sum2= ", gpasum2)
         self.gpasum.append(gpasum2)
-
+        """
 
     def predictThree(self):
+        # Runs a loop through all courses user will be doing for the sem and initialise there value in self.predictedgrades[1] to a randomly generated numerical value of grade based on their credit hour
         for i in range(1, self.numCourse + 1):
             if self.chcourse["course" + str(i)] == 3:
-                self.predictedgrades[3]["course" + str(i)] = random.choice(self.gpt3)
+                self.predictedgrades[3]["course" +
+                                        str(i)] = random.choice(self.gpt3)
             if self.chcourse["course" + str(i)] == 2:
-                self.predictedgrades[3]["course" + str(i)] = random.choice(self.gpt2)
+                self.predictedgrades[3]["course" +
+                                        str(i)] = random.choice(self.gpt2)
             if self.chcourse["course" + str(i)] == 1:
-                self.predictedgrades[3]["course" + str(i)] = random.choice(self.gpt1)
+                self.predictedgrades[3]["course" +
+                                        str(i)] = random.choice(self.gpt1)
+
+        # Variable to hold the predicted grades GPA; initialise to 0
         check = 0
+        # Keep running loop whiles check (pedicted grades GPA) is less than self.GPA (required GPA for the sem)
         while check < self.GPA:
+            # Variable used to exit loop when check equals required GPA
             flag = False
+            # Loop through all courses user will be doing for the sem
             for i in range(1, self.numCourse + 1):
+                # Keeps Increasing the numerical value of current course's grade to the numerical value of preceeding grade based on course's credit hours until maximum is reached(numerical value of 'A' based on credit hour);
+                # eg D(3.0 for 3 credit hour) to D+(4.5 for 3 credit hour) till A(12.0 for 3 credit hours)
 
                 if self.chcourse["course" + str(i)] == 3:
                     while self.predictedgrades[3]["course" + str(i)] < 12.0:
                         self.predictedgrades[3]["course" + str(i)] += 1.5
                         tsum = sum(self.predictedgrades[3].values())
                         check = tsum/self.totalch
+                        # Set flag to true and exit loop If predicted grades GPA equals required GPA
                         if check == self.GPA or check > self.GPA:
                             flag = True
                             break
@@ -648,6 +770,7 @@ class predictGrade(object):
                         self.predictedgrades[3]["course" + str(i)] += 1.0
                         tsum = sum(self.predictedgrades[3].values())
                         check = tsum/self.totalch
+                        # Set flag to true and exit loop If predicted grades GPA equals required GPA
                         if check == self.GPA or check > self.GPA:
                             flag = True
                             break
@@ -656,21 +779,35 @@ class predictGrade(object):
                         self.predictedgrades[3]["course" + str(i)] += 0.5
                         tsum = sum(self.predictedgrades[3].values())
                         check = tsum/self.totalch
+                        # Set flag to true and exit loop If predicted grades GPA equals required GPA
                         if check == self.GPA or check > self.GPA:
                             flag = True
                             break
+                # Exit for loop if flag is true
                 if flag == True:
                     break
         # print("predictthree =", self.predictedgrades[3])
+
+        """
+        Improved code
+        """
+        # Calls function to covert numerical value of predicted grades to grade letters
+        self.convertGradesToLetters(
+            self.predictedgrades[3], self.predictedgradesletters[3])
+
+        """
+        #Oldcode
+
         for key in self.predictedgrades[3]:
             if self.predictedgrades[3][key] == 0:
                 break
             creditHour = self.chcourse[key]
             self.predictedgradesletters[3][key] = self.gpt[creditHour][self.predictedgrades[3][key]]
-        gpasum3 = sum(self.predictedgrades[3].values()) / sum(self.chcourse.values())
+        gpasum3 = sum(
+            self.predictedgrades[3].values()) / sum(self.chcourse.values())
         #print("sum3= ", gpasum3)
         self.gpasum.append(gpasum3)
-
+        """
 
 # test2 = predictGrade()
 # test2.addCredithour(6)
@@ -679,5 +816,3 @@ class predictGrade(object):
 # test2.predictOne()
 # test2.predictTwo()
 # test2.predictThree()
-
-
