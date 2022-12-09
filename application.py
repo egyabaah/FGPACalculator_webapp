@@ -33,7 +33,7 @@ db = SQL(app.config["DATABASE_URI"])
 
 
 #
-@app.route("/", methods=["GET", "POST"])
+@app.route("/", methods=["GET"])
 def index():
     """
     Loads homepage
@@ -43,105 +43,6 @@ def index():
         session.clear()
         # Displays index.html
         return render_template("index.html")
-    # elif request.method == "POST":
-    #     cYear = request.form.get('level')
-    #     cSem = request.form.get('sem')
-    #     # print(request.form.getlist("level"))
-    #     try:
-    #         cSem = int(cSem)
-    #         cYear = int(cYear)
-    #     except:
-    #         # display error
-    #         pass
-    #     aSem = cSem - 1
-    #     if aSem == 2:
-    #         aSem = "2nd Semester"
-    #     else:
-    #         aSem = "1st Semester"
-    #     aYear = str(cYear) + "00"
-    #     if cSem == 3:
-    #         cYear += 1
-    #         cSem = 1
-    #     test1 = Grade()
-    #     for i in range(1, cYear + 1):
-    #         sem = dict()
-    #         sem2 = dict()
-
-    #         #test1.cgl = []
-
-    #         for j in range(1, 3):
-    #             if cSem == j and cYear == i:
-    #                 break
-    #             cgl = []
-    #             print("year=", i, "sem", j)
-
-    #             test1.userGrades["year" + str(i)] = sem
-    #             test1.creditHours["year" + str(i)] = sem2
-
-    #             cct = 0
-    #             numCourses = request.form.get("numCourses" + str(i) + str(j))
-    #             try:
-    #                 numCourses = int(numCourses)
-    #             except:
-    #                 pass
-    #                 # render apology
-    #             count = 1
-    #             while count < numCourses + 1:
-    #                 grade = request.form.get("course" + str(i) + str(j) + str(count))
-
-    #                 creditHour = request.form.get(
-    #                     "chcourse" + str(i) + str(j) + str(count))
-    #                 print(creditHour)
-    #                 try:
-    #                     creditHour = int(creditHour)
-    #                 except:
-    #                     #render apology
-    #                     pass
-    #                 if grade in test1.gpt[1].keys() and creditHour in test1.gpt.keys():
-    #                     if grade in ["E", "F"]:
-    #                         try:
-    #                             courseid = "resitcourse" + str(i) + str(j) + str(count)
-    #                             print(courseid)
-    #                             resitgrade = request.form.getlist(courseid)
-    #                             print(resitgrade)
-    #                             for b in range(len(resitgrade)):
-    #                                 if resitgrade[b] in test1.gpt[1].keys():
-    #                                     print("imam =" + resitgrade[b])
-    #                                     cgl.append(
-    #                                     test1.gpt[creditHour][resitgrade[b]])
-    #                                     cct += creditHour
-
-    #                         except:
-    #                             print('firsterror')
-    #                             pass
-    #                     print("We move and we move")
-    #                     cgl.append(test1.gpt[creditHour][grade])
-    #                     cct += creditHour
-    #                 count += 1
-    #             test1.creditHours["year" + str(i)]["sem"+ str(j)] = cct
-    #             test1.userGrades["year" + str(i)]["sem"+str(j)] = cgl
-
-    #     userGrades1 = test1.userGrades
-    #     print(userGrades1)
-    #     print(test1.creditHours)
-    #     for years in userGrades1:
-    #         print(years)
-    #         test1.calculateGPA(years)
-
-    #     test1.calculateCGPA()
-    #     for c in test1.allClass:
-    #         test1.classCalc(c)
-    #     myvals = {}
-    #     myvals["userGPA"] = test1.userGPA
-    #     myvals["toGetClass"] = test1.toGetClass
-    #     myvals["remainingGPA"] = test1.remainingGPA
-    #     myvals["actualCGPA"] = test1.actualCGPA
-    #     myvals["maxCGPA"] = test1.maxCGPA
-    #     myvals["lostGPA"] = test1.lostGPA
-    #     myvals["cYear"] = aYear
-    #     myvals["cSem"] = aSem
-    #     print(myvals)
-    #     return render_template("results.html", myvals = myvals)
 
 
 @app.route("/fgpa-result", methods=["GET", "POST"])
