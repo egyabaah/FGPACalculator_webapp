@@ -2,7 +2,7 @@
 
 #### Video Demo: [UG Partner (FGPA Calculator) - YouTube](https://www.youtube.com/watch?v=gDWsZYTmLZc)
 
-### Description:
+### Description: 
 
 ##### About:
 
