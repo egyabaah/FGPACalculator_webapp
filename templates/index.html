@@ -1,37 +1,60 @@
 {% extends "layout.html" %} {% block title %} Home {% endblock %} {% block
 script1 %}
 <script src="/static/form.js"></script>
-{%endblock %}
-
-{% block main %}
+<script>
+  AOS.init();
+</script>
+{%endblock %} {% block main %}
 <form id="form1" action="/fgpa-result" method="post">
   <fieldset id="staticform">
-
     <p class="staticp">What level are you currently?</p>
-    <select name="level" id="level" onchange="selectSem(this)"  required>
-      <option value="" >Please Select</option>
+    <select name="level" id="level" onchange="selectSem(this)" required>
+      <option value="">Please Select</option>
       <option value="1">Level 100</option>
       <option value="2">Level 200</option>
       <option value="3">Level 300</option>
       <option value="4">Level 400</option>
     </select>
-    <fieldset id="firstyear" style="display: none;">
-      <p style="color: brown; margin-top: 10px; margin-bottom: -5px; font-weight: bold;">Please tick the checkbox below if you have never written exams or have never received any grades since admission </p>
-      <label><input type="checkbox" name="year" id="firstyearbox" value="No" onchange="firstyearcheck();">&nbsp; I have no grades since admission</label>
+    <fieldset id="firstyear" style="display: none">
+      <p
+        style="
+          color: brown;
+          margin-top: 10px;
+          margin-bottom: -5px;
+          font-weight: bold;
+        "
+      >
+        Please tick the checkbox below if you have never written exams or have
+        never received any grades since admission
+      </p>
+      <label
+        ><input
+          type="checkbox"
+          name="year"
+          id="firstyearbox"
+          value="No"
+          onchange="firstyearcheck();"
+        />&nbsp; I have no grades since admission</label
+      >
     </fieldset>
-    <fieldset id="sem-radio" style="display: none;">
+    <fieldset id="sem-radio" style="display: none">
       <!--
       <label><input type="radio" name="sem" id="sem1" value="2" onchange="getCurrentYear()" />First Semester</label>
 
       <label><input required type="radio" name="sem" id="sem2" value="3" onchange="getCurrentYear()" />Second Semester</label> -->
     </fieldset>
   </fieldset>
-  <fieldset id="dynamic">
-  </fieldset>
-  <div class="submitdiv">
-    <input id="submitbutt" class="btn btn-primary" type="submit" value="Submit">
+  <div class="dynamic-class aos-init" data-aos="fade-up">
+    <fieldset id="dynamic"></fieldset>
   </div>
-
+  <div class="submitdiv">
+    <input
+      id="submitbutt"
+      class="btn btn-primary"
+      type="submit"
+      value="Submit"
+    />
+  </div>
 </form>
 <!-- <form action="/" method="post"></form>
 <form action="/" method="post"></form> -->
