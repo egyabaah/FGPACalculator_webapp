@@ -614,5 +614,5 @@ def about():
 
 @app.route("/app-ads.txt", methods=["GET"])
 def appAds():
-    path = "/app-ads.txt"
+    path = "app-ads.txt"
     return send_file(path, as_attachment=True)
