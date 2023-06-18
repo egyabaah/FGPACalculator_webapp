@@ -1,4 +1,4 @@
-from flask import Flask, flash, redirect, render_template, request, session, url_for
+from flask import Flask, flash, redirect, render_template, request, session, url_for, send_file
 from flask_session import Session
 from tempfile import mkdtemp
 from helpers import Grade, predictGrade
@@ -611,3 +611,8 @@ def gradepredictor():
 @app.route("/about", methods=["GET"])
 def about():
     return render_template("about.html")
+
+@app.route("/app-ads.txt", methods=["GET"])
+def appAds():
+    path = "/app-ads.txt"
+    return send_file(path, as_attachment=True)
