@@ -1,1 +1,350 @@
-var _0x5fec=["\x66\x69\x72\x73\x74\x79\x65\x61\x72\x62\x6F\x78","\x67\x65\x74\x45\x6C\x65\x6D\x65\x6E\x74\x42\x79\x49\x64","\x63\x68\x65\x63\x6B\x65\x64","\x73\x65\x6D\x2D\x72\x61\x64\x69\x6F","\x69\x6E\x6E\x65\x72\x48\x54\x4D\x4C","","\x64\x69\x73\x70\x6C\x61\x79","\x6E\x6F\x6E\x65","\x63\x73\x73","\x23\x73\x65\x6D\x2D\x72\x61\x64\x69\x6F","\x64\x79\x6E\x61\x6D\x69\x63","\x73\x65\x6D\x31","\x3C\x70\x20\x63\x6C\x61\x73\x73\x3D\x73\x74\x61\x74\x69\x63\x70\x20\x3E\x57\x68\x61\x74\x20\x73\x65\x6D\x65\x73\x74\x65\x72\x20\x61\x72\x65\x20\x79\x6F\x75\x20\x63\x75\x72\x72\x65\x6E\x74\x6C\x79\x20\x69\x6E\x3C\x2F\x70\x3E\x20\x3C\x6C\x61\x62\x65\x6C\x3E\x3C\x69\x6E\x70\x75\x74\x20\x74\x79\x70\x65\x3D\x72\x61\x64\x69\x6F\x20\x6E\x61\x6D\x65\x3D\x73\x65\x6D\x20\x20\x69\x64\x3D\x73\x65\x6D\x31\x20\x76\x61\x6C\x75\x65\x3D\x32\x20\x20\x6F\x6E\x63\x68\x61\x6E\x67\x65\x3D\x67\x65\x74\x43\x75\x72\x72\x65\x6E\x74\x59\x65\x61\x72\x28\x29\x20\x2F\x3E\x46\x69\x72\x73\x74\x20\x53\x65\x6D\x65\x73\x74\x65\x72\x3C\x2F\x6C\x61\x62\x65\x6C\x3E\x20\x3C\x6C\x61\x62\x65\x6C\x3E\x3C\x69\x6E\x70\x75\x74\x20\x72\x65\x71\x75\x69\x72\x65\x64\x20\x74\x79\x70\x65\x3D\x72\x61\x64\x69\x6F\x20\x6E\x61\x6D\x65\x3D\x73\x65\x6D\x20\x69\x64\x3D\x73\x65\x6D\x32\x20\x76\x61\x6C\x75\x65\x3D\x33\x20\x6F\x6E\x63\x68\x61\x6E\x67\x65\x3D\x67\x65\x74\x43\x75\x72\x72\x65\x6E\x74\x59\x65\x61\x72\x28\x29\x20\x2F\x3E\x53\x65\x63\x6F\x6E\x64\x20\x53\x65\x6D\x65\x73\x74\x65\x72\x3C\x2F\x6C\x61\x62\x65\x6C\x3E","\x73\x65\x6D","\x67\x65\x74\x45\x6C\x65\x6D\x65\x6E\x74\x73\x42\x79\x4E\x61\x6D\x65","\x6C\x65\x6E\x67\x74\x68","\x76\x61\x6C\x75\x65","\x31","\x23\x66\x69\x72\x73\x74\x79\x65\x61\x72","\x23","\x70\x72\x65\x76","\x76\x61\x6C","\x64\x61\x74\x61","\x69\x64","\x73\x75\x62\x73\x74\x72\x69\x6E\x67","\x63\x68\x63\x6F\x75\x72\x73\x65","\x45","\x46","\x64\x69\x76","\x63\x72\x65\x61\x74\x65\x45\x6C\x65\x6D\x65\x6E\x74","\x3C\x70\x3E\x20\x50\x6C\x65\x61\x73\x65\x20\x68\x61\x76\x65\x20\x79\x6F\x75\x20\x77\x72\x69\x74\x74\x65\x6E\x20\x72\x65\x73\x69\x74\x20\x66\x6F\x72\x20\x63\x6F\x75\x72\x73\x65","\x3C\x2F\x70\x3E","\x3C\x69\x6E\x70\x75\x74\x20\x74\x79\x70\x65\x3D\x72\x61\x64\x69\x6F\x20\x6E\x61\x6D\x65\x3D\x72\x65\x73\x69\x74","\x20\x69\x64\x3D\x72\x65\x73\x69\x74","\x20\x76\x61\x6C\x75\x65\x3D\x79\x65\x73","\x20\x6F\x6E\x63\x68\x61\x6E\x67\x65\x3D\x67\x65\x74\x52\x65\x73\x69\x74\x47\x72\x61\x64\x65\x28\x65\x76\x65\x6E\x74\x2C","\x29","\x20\x2F\x3E","\x59\x65\x73","\x20\x76\x61\x6C\x75\x65\x3D\x6E\x6F","\x4E\x6F","\x72\x65\x73\x69\x74\x72\x61\x64\x69\x6F","\x73\x65\x74\x41\x74\x74\x72\x69\x62\x75\x74\x65","\x63\x6C\x61\x73\x73","\x61\x70\x70\x65\x6E\x64\x43\x68\x69\x6C\x64","\x69\x6E\x64\x69\x76\x69\x64\x75\x61\x6C\x47\x72\x61\x64\x65","\x6D\x61\x69\x6E\x64\x69\x76\x72\x65\x73\x69\x74","\x64\x69\x76\x72\x65\x73\x69\x74","\x63\x6F\x75\x72\x73\x65","\x72\x65\x6D\x6F\x76\x65","\x74\x61\x72\x67\x65\x74","\x79\x65\x73","\x3C\x64\x69\x76\x20\x69\x64\x3D\x72\x65\x73\x69\x74\x67\x72\x61\x64\x65","\x3E","\x3C\x68\x36\x3E\x20\x50\x6C\x65\x61\x73\x65\x20\x73\x65\x6C\x65\x63\x74\x20\x79\x6F\x75\x72\x20\x72\x65\x73\x69\x74\x20\x67\x72\x61\x64\x65\x20\x61\x6E\x64\x20\x63\x72\x65\x64\x69\x74\x20\x68\x6F\x75\x72\x73\x20\x66\x6F\x72\x20\x43\x6F\x75\x72\x73\x65\x31\x3C\x2F\x68\x36\x3E","\x3C\x70\x20\x69\x64\x3D\x67\x72\x61\x64\x65\x63\x72\x65\x64\x69\x74\x70\x3E\x20\x47\x72\x61\x64\x65\x20\x26\x65\x6D\x73\x70\x3B\x20\x26\x65\x6D\x73\x70\x3B\x20\x26\x65\x6D\x73\x70\x3B\x20\x26\x6E\x62\x73\x70\x3B\x20\x26\x6E\x62\x73\x70\x3B\x20\x43\x72\x65\x64\x69\x74\x20\x48\x6F\x75\x72\x20\x3C\x2F\x70\x3E","\x3C\x73\x65\x6C\x65\x63\x74\x20\x72\x65\x71\x75\x69\x72\x65\x64","\x20\x6F\x6E\x63\x68\x61\x6E\x67\x65\x3D\x72\x65\x73\x69\x74\x43\x68\x65\x63\x6B\x28\x74\x68\x69\x73\x29","\x20\x69\x64\x3D\x63\x6F\x75\x72\x73\x65\x72\x65\x73\x69\x74","\x20\x6E\x61\x6D\x65\x3D\x72\x65\x73\x69\x74\x63\x6F\x75\x72\x73\x65","\x3C\x6F\x70\x74\x69\x6F\x6E\x20\x73\x65\x6C\x65\x63\x74\x65\x64\x20\x64\x69\x73\x61\x62\x6C\x65\x64\x20\x68\x69\x64\x64\x65\x6E\x20\x76\x61\x6C\x75\x65\x3D","\x20","\x50\x6C\x65\x61\x73\x65\x20\x73\x65\x6C\x65\x63\x74","\x3C\x2F\x6F\x70\x74\x69\x6F\x6E\x3E","\x3C\x6F\x70\x74\x69\x6F\x6E\x20\x76\x61\x6C\x75\x65\x3D\x4E\x2F\x41\x3E","\x4E\x2F\x41","\x3C\x6F\x70\x74\x69\x6F\x6E\x20\x76\x61\x6C\x75\x65\x3D\x41\x3E","\x41","\x3C\x6F\x70\x74\x69\x6F\x6E\x20\x76\x61\x6C\x75\x65\x3D\x42\x2B\x3E","\x42\x2B","\x3C\x6F\x70\x74\x69\x6F\x6E\x20\x76\x61\x6C\x75\x65\x3D\x42\x3E","\x42","\x3C\x6F\x70\x74\x69\x6F\x6E\x20\x76\x61\x6C\x75\x65\x3D\x43\x2B\x3E","\x43\x2B","\x3C\x6F\x70\x74\x69\x6F\x6E\x20\x76\x61\x6C\x75\x65\x3D\x43\x3E","\x43","\x3C\x6F\x70\x74\x69\x6F\x6E\x20\x76\x61\x6C\x75\x65\x3D\x44\x2B\x3E","\x44\x2B","\x3C\x6F\x70\x74\x69\x6F\x6E\x20\x76\x61\x6C\x75\x65\x3D\x44\x3E","\x44","\x3C\x6F\x70\x74\x69\x6F\x6E\x20\x76\x61\x6C\x75\x65\x3D\x45\x3E","\x3C\x6F\x70\x74\x69\x6F\x6E\x20\x76\x61\x6C\x75\x65\x3D\x46\x3E","\x3C\x2F\x73\x65\x6C\x65\x63\x74\x3E","\x3C\x73\x65\x6C\x65\x63\x74\x20\x72\x65\x71\x75\x69\x72\x65\x64\x20\x69\x64\x3D\x63\x68\x63\x6F\x75\x72\x73\x65\x72\x65\x73\x69\x74","\x20\x6E\x61\x6D\x65\x3D\x63\x68\x63\x6F\x75\x72\x73\x65\x72\x65\x73\x69\x74","\x3C\x6F\x70\x74\x69\x6F\x6E\x20\x73\x65\x6C\x65\x63\x74\x65\x64\x20\x76\x61\x6C\x75\x65\x3D","\x3C\x2F\x64\x69\x76\x3E","\x6D\x61\x69\x6E\x64\x69\x76","\x67\x65\x74\x47\x72\x61\x64\x65\x73\x44\x69\x76","\x66\x69\x65\x6C\x64\x73\x65\x74","\x3C\x70\x3E\x50\x6C\x65\x61\x73\x65\x20\x65\x6E\x74\x65\x72\x20\x67\x72\x61\x64\x65\x73\x20\x66\x6F\x72\x20\x43\x6F\x75\x72\x73\x65\x73\x20\x6F\x66\x66\x65\x72\x65\x64\x20","\x69\x6E\x20\x4C\x65\x76\x65\x6C","\x30\x30\x20\x53\x65\x6D\x65\x73\x74\x65\x72","\x3C\x62\x72\x3E","\x3C\x64\x69\x76\x20\x69\x64\x3D\x69\x6E\x64\x69\x76\x69\x64\x75\x61\x6C\x47\x72\x61\x64\x65","\x20\x63\x6C\x61\x73\x73\x3D\x69\x6E\x64\x69\x76\x69\x64\x75\x61\x6C\x47\x72\x61\x64\x65","\x3C\x68\x36\x3E","\x50\x6C\x65\x61\x73\x65\x20\x73\x65\x6C\x65\x63\x74\x20\x79\x6F\x75\x72\x20\x67\x72\x61\x64\x65\x20\x61\x6E\x64\x20\x63\x72\x65\x64\x69\x74\x20\x68\x6F\x75\x72\x73\x20\x66\x6F\x72\x20\x43\x6F\x75\x72\x73\x65","\x3C\x2F\x68\x36\x3E","\x20\x69\x64\x3D\x63\x6F\x75\x72\x73\x65","\x20\x6E\x61\x6D\x65\x3D\x63\x6F\x75\x72\x73\x65","\x3C\x73\x65\x6C\x65\x63\x74\x20\x72\x65\x71\x75\x69\x72\x65\x64\x20\x69\x64\x3D\x63\x68\x63\x6F\x75\x72\x73\x65","\x20\x6E\x61\x6D\x65\x3D\x63\x68\x63\x6F\x75\x72\x73\x65","\x3C\x6F\x70\x74\x69\x6F\x6E\x20\x64\x69\x73\x61\x62\x6C\x65\x64\x20\x68\x69\x64\x64\x65\x6E\x20\x76\x61\x6C\x75\x65\x3D\x20","\x3C\x6F\x70\x74\x69\x6F\x6E\x20\x73\x65\x6C\x65\x63\x74\x65\x64\x20\x76\x61\x6C\x75\x65\x3D\x33\x3E","\x33","\x3C\x6F\x70\x74\x69\x6F\x6E\x20\x76\x61\x6C\x75\x65\x3D\x32\x3E","\x32","\x3C\x6F\x70\x74\x69\x6F\x6E\x20\x76\x61\x6C\x75\x65\x3D\x31\x3E","\x6E\x75\x6D\x43\x6F\x75\x72\x73\x65\x73\x44\x69\x76","\x3C\x68\x34\x20\x69\x64\x3D\x62\x69\x67\x2D\x74\x65\x78\x74\x3E\x50\x6C\x65\x61\x73\x65\x20\x69\x6E\x70\x75\x74\x20\x79\x6F\x75\x72\x20\x67\x72\x61\x64\x65\x73\x20\x69\x6E\x20\x74\x68\x65\x69\x72\x20\x72\x65\x73\x70\x65\x63\x74\x69\x76\x65\x20\x73\x65\x6D\x65\x73\x74\x65\x72\x73\x20\x63\x6F\x6C\x75\x6D\x6E\x3C\x2F\x68\x34\x3E","\x23\x6C\x65\x76\x65\x6C","\x69\x6E\x70\x75\x74\x5B\x6E\x61\x6D\x65\x3D\x27\x73\x65\x6D\x27\x5D\x3A\x63\x68\x65\x63\x6B\x65\x64","\x68\x33","\x3C\x68\x34\x3E","\x4C\x65\x76\x65\x6C\x20","\x30\x30","\x20\x53\x65\x6D\x65\x73\x74\x65\x72\x20","\x3C\x2F\x68\x34\x3E","\x68\x34","\x3C\x68\x36\x3E\x20\x48\x6F\x77\x20\x6D\x61\x6E\x79\x20\x63\x6F\x75\x72\x73\x65\x73\x20\x64\x69\x64\x20\x79\x6F\x75\x20\x6F\x66\x66\x65\x72\x20\x69\x6E\x20\x74\x68\x69\x73\x20\x73\x65\x6D\x65\x73\x74\x65\x72\x3A\x20\x3C\x2F\x68\x36\x3E","\x44\x69\x76","\x3C\x70\x3E\x43\x6C\x69\x63\x6B\x20\x6F\x6E\x20\x27\x52\x65\x6D\x6F\x76\x65\x20\x53\x65\x6D\x27\x20\x49\x66\x20\x79\x6F\x75\x20\x64\x6F\x6E\x27\x74\x20\x68\x61\x76\x65\x20\x61\x6E\x79\x20\x67\x72\x61\x64\x65\x73\x20\x66\x6F\x72\x20\x74\x68\x69\x73\x20\x73\x65\x6D\x3C\x2F\x70\x3E","\x3C\x73\x65\x6C\x65\x63\x74\x20","\x20\x69\x64\x3D","\x6E\x75\x6D\x43\x6F\x75\x72\x73\x65\x73","\x20\x6E\x61\x6D\x65\x20\x3D","\x20\x6F\x6E\x63\x68\x61\x6E\x67\x65\x20\x3D","\x67\x65\x74\x47\x72\x61\x64\x65\x73\x28\x74\x68\x69\x73\x29","\x20\x6F\x6E\x6D\x6F\x75\x73\x65\x6F\x76\x65\x72\x3D\x6E\x6F\x77\x28\x74\x68\x69\x73\x2E\x69\x64\x29","\x20\x72\x65\x71\x75\x69\x72\x65\x64\x3D\x74\x72\x75\x65","\x20\x3E","\x3C\x6F\x70\x74\x69\x6F\x6E\x20\x73\x65\x6C\x65\x63\x74\x65\x64\x20\x64\x69\x73\x61\x62\x6C\x65\x64\x20\x68\x69\x64\x64\x65\x6E\x20\x76\x61\x6C\x75\x65\x3D\x20","\x3C\x6F\x70\x74\x69\x6F\x6E\x20\x76\x61\x6C\x75\x65\x3D","\x3C\x62\x75\x74\x74\x6F\x6E\x20\x69\x64\x3D\x73","\x20\x6F\x6E\x63\x6C\x69\x63\x6B\x3D\x72\x65\x6D\x6F\x76\x65\x53\x65\x6D\x28\x74\x68\x69\x73\x2E\x69\x64\x29","\x52\x65\x6D\x6F\x76\x65\x20\x53\x65\x6D","\x3C\x2F\x62\x75\x74\x74\x6F\x6E\x3E","\x73\x65\x6D\x32","\x6C\x65\x76\x65\x6C"];function firstyearcheck(){var _0x5e19x2=document[_0x5fec[1]](_0x5fec[0]);if(_0x5e19x2[_0x5fec[2]]== true){var _0x5e19x3=document[_0x5fec[1]](_0x5fec[3]);_0x5e19x3[_0x5fec[4]]= _0x5fec[5];$(_0x5fec[9])[_0x5fec[8]](_0x5fec[6],_0x5fec[7]);var _0x5e19x4=document[_0x5fec[1]](_0x5fec[10]);_0x5e19x4[_0x5fec[4]]= _0x5fec[5]}else {var _0x5e19x2=document[_0x5fec[1]](_0x5fec[0]);_0x5e19x2[_0x5fec[2]]= false;var _0x5e19x3=document[_0x5fec[1]](_0x5fec[3]);var _0x5e19x5=document[_0x5fec[1]](_0x5fec[11]);if(_0x5e19x5== null){_0x5e19x3[_0x5fec[4]]= _0x5fec[12]};$(_0x5fec[9])[_0x5fec[8]](_0x5fec[6],_0x5fec[5])}}function selectSem(_0x5e19x7){var _0x5e19x8=document[_0x5fec[14]](_0x5fec[13]);for(var _0x5e19x9=0;_0x5e19x9< _0x5e19x8[_0x5fec[15]];_0x5e19x9++){if(_0x5e19x8[_0x5e19x9][_0x5fec[2]]== true){getCurrentYear();break}};var _0x5e19xa=_0x5e19x7[_0x5fec[16]];if(_0x5e19xa== _0x5fec[17]){var _0x5e19x5=document[_0x5fec[1]](_0x5fec[11]);var _0x5e19x2=document[_0x5fec[1]](_0x5fec[0]);_0x5e19x2[_0x5fec[2]]= false;if(_0x5e19x5== null){var _0x5e19x3=document[_0x5fec[1]](_0x5fec[3]);_0x5e19x3[_0x5fec[4]]= _0x5fec[12]};$(_0x5fec[18])[_0x5fec[8]](_0x5fec[6],_0x5fec[5]);$(_0x5fec[9])[_0x5fec[8]](_0x5fec[6],_0x5fec[5])}else {if(_0x5e19xa!= _0x5fec[5]){var _0x5e19x3=document[_0x5fec[1]](_0x5fec[3]);var _0x5e19x5=document[_0x5fec[1]](_0x5fec[11]);if(_0x5e19x5== null){_0x5e19x3[_0x5fec[4]]= _0x5fec[12]};$(_0x5fec[18])[_0x5fec[8]](_0x5fec[6],_0x5fec[7]);$(_0x5fec[9])[_0x5fec[8]](_0x5fec[6],_0x5fec[5])}else {var _0x5e19x2=document[_0x5fec[1]](_0x5fec[0]);_0x5e19x2[_0x5fec[2]]= false;$(_0x5fec[9])[_0x5fec[8]](_0x5fec[6],_0x5fec[7])}}}function now(_0x5e19x7){var _0x5e19xc=$(_0x5fec[19]+ _0x5e19x7);_0x5e19xc[_0x5fec[22]](_0x5fec[20],_0x5e19xc[_0x5fec[21]]())}function resitCheck(_0x5e19x7){var _0x5e19xe=_0x5e19x7[_0x5fec[23]];var _0x5e19xf=_0x5e19xe[_0x5fec[24]](6);var _0x5e19x10=_0x5e19xf.toString();_0x5e19x10= _0x5e19x10[_0x5fec[24]](_0x5e19x10[_0x5fec[15]]- 3);var _0x5e19x11=_0x5fec[25]+ _0x5e19x10;var _0x5e19x12=document[_0x5fec[1]](_0x5e19x11)[_0x5fec[16]];var _0x5e19x13=document[_0x5fec[1]](_0x5e19xe)[_0x5fec[16]];if(_0x5e19x13== _0x5fec[26]|| _0x5e19x13== _0x5fec[27]){newDiv= document[_0x5fec[29]](_0x5fec[28]);selectHTML= _0x5fec[5];selectHTML+= _0x5fec[30]+ _0x5e19xe[_0x5fec[24]](_0x5e19xe[_0x5fec[15]]- 1)+ _0x5fec[31];selectHTML+= _0x5fec[32]+ _0x5e19xe+ _0x5fec[33]+ _0x5e19xe+ _0x5fec[34]+ _0x5fec[35]+ _0x5e19x10+ _0x5fec[36]+ _0x5fec[37]+ _0x5fec[38];selectHTML+= _0x5fec[32]+ _0x5e19xe+ _0x5fec[33]+ _0x5e19xe+ _0x5fec[39]+ _0x5fec[35]+ _0x5e19x10+ _0x5fec[36]+ _0x5fec[37]+ _0x5fec[40];newDiv[_0x5fec[4]]= selectHTML;var _0x5e19x14=document[_0x5fec[1]](_0x5fec[41]+ _0x5e19x10);if(_0x5e19x14== null){newDiv[_0x5fec[42]](_0x5fec[23],_0x5fec[41]+ _0x5e19x10);newDiv[_0x5fec[42]](_0x5fec[43],_0x5fec[41]);document[_0x5fec[1]](_0x5fec[45]+ _0x5e19x10)[_0x5fec[44]](newDiv)}else {newDiv[_0x5fec[42]](_0x5fec[23],_0x5fec[46]+ _0x5e19xe);var _0x5e19x15=_0x5fec[47]+ _0x5e19xe[_0x5fec[24]](0,_0x5e19xe[_0x5fec[15]]- 19)+ _0x5e19x10;var _0x5e19x16=document[_0x5fec[1]](_0x5e19x15);if(_0x5e19x16== null){document[_0x5fec[1]](_0x5fec[41]+ _0x5e19x10)[_0x5fec[44]](newDiv)}else {document[_0x5fec[1]](_0x5e19x15)[_0x5fec[44]](newDiv)}}}else {if(_0x5e19x7[_0x5fec[23]]== _0x5fec[48]+ _0x5e19x10){try{document[_0x5fec[1]](_0x5fec[41]+ _0x5e19x10)[_0x5fec[4]]= _0x5fec[5]}catch(error){;}}else {try{childdiv= _0x5fec[46]+ _0x5e19x7[_0x5fec[23]][_0x5fec[24]](0,_0x5e19x7[_0x5fec[23]][_0x5fec[15]]- 3)+ _0x5e19x10;document[_0x5fec[1]](childdiv)[_0x5fec[49]]()}catch(error){;}}}}function getResitGrade(_0x5e19x7,_0x5e19xf){var _0x5e19x18=_0x5e19x7[_0x5fec[50]][_0x5fec[16]];if(_0x5e19x18== _0x5fec[51]){var _0x5e19x10=_0x5e19xf.toString();var _0x5e19x11=_0x5fec[25]+ _0x5e19x10[_0x5fec[24]](_0x5e19x10[_0x5fec[15]]- 3);var _0x5e19x12=document[_0x5fec[1]](_0x5e19x11)[_0x5fec[16]];newDiv= document[_0x5fec[29]](_0x5fec[28]);selectHTML= _0x5fec[5];selectHTML+= _0x5fec[52]+ _0x5e19xf+ _0x5fec[53];selectHTML+= _0x5fec[54];selectHTML+= _0x5fec[55];selectHTML+= _0x5fec[56]+ _0x5fec[57]+ _0x5fec[58]+ _0x5e19x7[_0x5fec[50]][_0x5fec[23]]+ _0x5fec[59]+ _0x5e19xf+ _0x5fec[53];selectHTML+= _0x5fec[60]+ _0x5fec[61]+ _0x5fec[53]+ _0x5fec[62]+ _0x5fec[63];selectHTML+= _0x5fec[64]+ _0x5fec[65]+ _0x5fec[63];selectHTML+= _0x5fec[66]+ _0x5fec[67]+ _0x5fec[63];selectHTML+= _0x5fec[68]+ _0x5fec[69]+ _0x5fec[63];selectHTML+= _0x5fec[70]+ _0x5fec[71]+ _0x5fec[63];selectHTML+= _0x5fec[72]+ _0x5fec[73]+ _0x5fec[63];selectHTML+= _0x5fec[74]+ _0x5fec[75]+ _0x5fec[63];selectHTML+= _0x5fec[76]+ _0x5fec[77]+ _0x5fec[63];selectHTML+= _0x5fec[78]+ _0x5fec[79]+ _0x5fec[63];selectHTML+= _0x5fec[80]+ _0x5fec[26]+ _0x5fec[63];selectHTML+= _0x5fec[81]+ _0x5fec[27]+ _0x5fec[63];selectHTML+= _0x5fec[82];selectHTML+= _0x5fec[83]+ _0x5e19xf+ _0x5fec[84]+ _0x5e19xf+ _0x5fec[53];selectHTML+= _0x5fec[85]+ _0x5e19x12+ _0x5fec[53]+ _0x5e19x12+ _0x5fec[63];selectHTML+= _0x5fec[82];selectHTML+= _0x5fec[86];newDiv[_0x5fec[4]]= selectHTML;var _0x5e19x19=_0x5e19x7[_0x5fec[50]][_0x5fec[23]][_0x5fec[24]](5);newDiv[_0x5fec[42]](_0x5fec[23],_0x5fec[28]+ _0x5e19x7[_0x5fec[50]][_0x5fec[23]]);try{document[_0x5fec[1]](_0x5fec[87]+ _0x5e19x7[_0x5fec[50]][_0x5fec[23]])[_0x5fec[44]](newDiv)}catch(error){document[_0x5fec[1]](_0x5fec[41]+ _0x5e19xf)[_0x5fec[44]](newDiv)}}else {document[_0x5fec[1]](_0x5fec[28]+ _0x5e19x7[_0x5fec[50]][_0x5fec[23]])[_0x5fec[49]]()}}function getGrades(_0x5e19x7){now(_0x5e19x7[_0x5fec[23]]);var _0x5e19xe=_0x5e19x7[_0x5fec[16]];_0x5e19xe++;var _0x5e19x1b=_0x5e19x7[_0x5fec[23]][10];var _0x5e19x1c=_0x5e19x7[_0x5fec[23]][11];var _0x5e19x1d=0;try{document[_0x5fec[1]](_0x5fec[88]+ _0x5e19x1b+ _0x5e19x1c)[_0x5fec[49]]()}catch(error){;};var _0x5e19x1e=document[_0x5fec[29]](_0x5fec[89]);_0x5e19x1e[_0x5fec[42]](_0x5fec[23],_0x5fec[88]+ _0x5e19x1b+ _0x5e19x1c);selectHTML= _0x5fec[5];selectHTML= _0x5fec[90]+ _0x5fec[91]+ _0x5e19x1b+ _0x5fec[92]+ _0x5e19x1c+ _0x5fec[31];selectHTML+= _0x5fec[93];for(i= 1;i< _0x5e19xe;i++){selectHTML+= _0x5fec[94]+ _0x5e19x1b+ _0x5e19x1c+ i+ _0x5fec[95]+ _0x5fec[53];selectHTML+= _0x5fec[93];selectHTML+= _0x5fec[96]+ _0x5fec[97]+ i+ _0x5fec[98];selectHTML+= _0x5fec[55];selectHTML+= _0x5fec[56]+ _0x5fec[57]+ _0x5fec[99]+ _0x5e19x1b+ _0x5e19x1c+ i+ _0x5fec[100]+ _0x5e19x1b+ _0x5e19x1c+ i+ _0x5fec[53];selectHTML+= _0x5fec[60]+ _0x5fec[61]+ _0x5fec[53]+ _0x5fec[62]+ _0x5fec[63];selectHTML+= _0x5fec[64]+ _0x5fec[65]+ _0x5fec[63];selectHTML+= _0x5fec[66]+ _0x5fec[67]+ _0x5fec[63];selectHTML+= _0x5fec[68]+ _0x5fec[69]+ _0x5fec[63];selectHTML+= _0x5fec[70]+ _0x5fec[71]+ _0x5fec[63];selectHTML+= _0x5fec[72]+ _0x5fec[73]+ _0x5fec[63];selectHTML+= _0x5fec[74]+ _0x5fec[75]+ _0x5fec[63];selectHTML+= _0x5fec[76]+ _0x5fec[77]+ _0x5fec[63];selectHTML+= _0x5fec[78]+ _0x5fec[79]+ _0x5fec[63];selectHTML+= _0x5fec[80]+ _0x5fec[26]+ _0x5fec[63];selectHTML+= _0x5fec[81]+ _0x5fec[27]+ _0x5fec[63];selectHTML+= _0x5fec[82];selectHTML+= _0x5fec[101]+ _0x5e19x1b+ _0x5e19x1c+ i+ _0x5fec[102]+ _0x5e19x1b+ _0x5e19x1c+ i+ _0x5fec[53];selectHTML+= _0x5fec[103]+ _0x5fec[61]+ _0x5fec[53]+ _0x5fec[62]+ _0x5fec[63];selectHTML+= _0x5fec[104]+ _0x5fec[105]+ _0x5fec[63];selectHTML+= _0x5fec[106]+ _0x5fec[107]+ _0x5fec[63];selectHTML+= _0x5fec[108]+ _0x5fec[17]+ _0x5fec[63];selectHTML+= _0x5fec[82];selectHTML+= _0x5fec[86]};_0x5e19x1e[_0x5fec[4]]= selectHTML;document[_0x5fec[1]](_0x5fec[109]+ _0x5e19x1b+ _0x5e19x1c)[_0x5fec[44]](_0x5e19x1e)}function getCurrentYear(){document[_0x5fec[1]](_0x5fec[10])[_0x5fec[4]]= _0x5fec[5];document[_0x5fec[1]](_0x5fec[10])[_0x5fec[4]]+= _0x5fec[110];var _0x5e19x20=parseInt($(_0x5fec[111])[_0x5fec[21]]());_0x5e19x20++;var _0x5e19x21=parseInt($(_0x5fec[112])[_0x5fec[21]]());_0x5e19x21++;var _0x5e19x1c=1;var _0x5e19x1b=1;for(let _0x5e19x9=1;_0x5e19x9< _0x5e19x20;_0x5e19x9++){for(let _0x5e19x22=1;_0x5e19x22< 3;_0x5e19x22++){if(_0x5e19x9== _0x5e19x20- 1&& _0x5e19x22== _0x5e19x21- 1){break};var _0x5e19x23=document[_0x5fec[29]](_0x5fec[113]);var _0x5e19x24=_0x5fec[114]+ _0x5fec[115]+ _0x5e19x9+ _0x5fec[116]+ _0x5fec[117]+ _0x5e19x22+ _0x5fec[118];var _0x5e19x25=document[_0x5fec[29]](_0x5fec[119]);_0x5e19x24+= _0x5fec[120];_0x5e19x23[_0x5fec[4]]+= _0x5e19x24;_0x5e19x23[_0x5fec[42]](_0x5fec[23],_0x5fec[121]+ _0x5e19x9+ _0x5e19x22);var _0x5e19x1e=document[_0x5fec[29]](_0x5fec[89]);_0x5e19x1e[_0x5fec[42]](_0x5fec[43],_0x5fec[109]);_0x5e19x1e[_0x5fec[42]](_0x5fec[23],_0x5fec[109]+ _0x5e19x9+ _0x5e19x22);var _0x5e19x26=_0x5fec[5];_0x5e19x26+= _0x5e19x24;if(_0x5e19x9== _0x5e19x20- 1&& _0x5e19x22== _0x5e19x21- 2){_0x5e19x26+= _0x5fec[122]};_0x5e19x26+= _0x5fec[123]+ _0x5fec[124]+ _0x5fec[125]+ _0x5e19x9+ _0x5e19x22+ _0x5fec[126]+ _0x5fec[125]+ _0x5e19x9+ _0x5e19x22+ _0x5fec[127]+ _0x5fec[128]+ _0x5fec[129]+ _0x5fec[130]+ _0x5fec[131];_0x5e19x26+= _0x5fec[132]+ _0x5fec[61]+ _0x5fec[53]+ _0x5fec[62]+ _0x5fec[63];for(k= 1;k< 11;k++){_0x5e19x26+= _0x5fec[133]+ k+ _0x5fec[53]+ k+ _0x5fec[63]};_0x5e19x26+= _0x5fec[82];if(_0x5e19x9== _0x5e19x20- 1&& _0x5e19x22== _0x5e19x21- 2){_0x5e19x26+= _0x5fec[134]+ _0x5e19x9+ _0x5e19x22+ _0x5fec[135]+ _0x5fec[53]+ _0x5fec[136]+ _0x5fec[137]};_0x5e19x1e[_0x5fec[4]]= _0x5e19x26;document[_0x5fec[1]](_0x5fec[10])[_0x5fec[44]](_0x5e19x1e)}}}function removeSem(_0x5e19x28){var _0x5e19xe=_0x5e19x28[_0x5fec[24]](1);var _0x5e19x29=_0x5fec[109]+ _0x5e19xe;document[_0x5fec[1]](_0x5e19x29)[_0x5fec[4]]= _0x5fec[5];var _0x5e19x20=parseInt($(_0x5fec[111])[_0x5fec[21]]());var _0x5e19x2a=_0x5e19x20- 1;var _0x5e19x21=parseInt($(_0x5fec[112])[_0x5fec[21]]());if(_0x5e19x21== 2){document[_0x5fec[1]](_0x5fec[138])[_0x5fec[2]]= true;document[_0x5fec[1]](_0x5fec[139])[_0x5fec[16]]= _0x5e19x2a}else {document[_0x5fec[1]](_0x5fec[11])[_0x5fec[2]]= true}}
+// Adding dynamic fields to form1
+
+function firstyearcheck(){
+    var firstcheck = document.getElementById("firstyearbox")
+    if(firstcheck.checked == true){
+      var semradio = document.getElementById("sem-radio")
+      semradio.innerHTML = ""
+      $("#sem-radio").css("display", "none");
+      var dynamicfield = document.getElementById("dynamic");
+      dynamicfield.innerHTML = "";
+  
+    }
+    else{
+      var firstcheck = document.getElementById("firstyearbox");
+      firstcheck.checked = false;
+      var semradio = document.getElementById("sem-radio")
+      var sem1 = document.getElementById("sem1")
+      // console.log(sem1)
+      if (sem1 == null){
+  
+        semradio.innerHTML = "<p class=staticp >What semester are you currently in</p> <label><input type=radio name=sem  id=sem1 value=2  onchange=getCurrentYear() />First Semester</label> <label><input required type=radio name=sem id=sem2 value=3 onchange=getCurrentYear() />Second Semester</label>"
+      }
+      $("#sem-radio").css("display", "");
+  
+    }
+  }
+  function selectSem(event){
+    var ele = document.getElementsByName("sem")
+    for(var i=0;i<ele.length;i++){
+      if (ele[i].checked == true) {
+        getCurrentYear();
+        break;
+      }
+    }
+  
+    var value1 = event.value;
+    if (value1 == "1"){
+      var sem1 = document.getElementById("sem1")
+      // console.log(sem1)
+      var firstcheck = document.getElementById("firstyearbox");
+      firstcheck.checked = false;
+      if (sem1 == null){
+        var semradio = document.getElementById("sem-radio")
+        semradio.innerHTML = "<p class=staticp >What semester are you currently in</p> <label><input type=radio name=sem  id=sem1 value=2  onchange=getCurrentYear() />First Semester</label> <label><input required type=radio name=sem id=sem2 value=3 onchange=getCurrentYear() />Second Semester</label>"
+      }
+      
+  
+      $("#firstyear").css("display", "");
+      $("#sem-radio").css("display", "");
+    }
+    else if (value1 != ""){
+      var semradio = document.getElementById("sem-radio")
+      var sem1 = document.getElementById("sem1")
+      // console.log(sem1)
+      if (sem1 == null){
+        semradio.innerHTML = "<p class=staticp >What semester are you currently in</p> <label><input type=radio name=sem  id=sem1 value=2  onchange=getCurrentYear() />First Semester</label> <label><input required type=radio name=sem id=sem2 value=3 onchange=getCurrentYear() />Second Semester</label>"
+      }
+      $("#firstyear").css("display", "none");
+      $("#sem-radio").css("display", "");
+    }
+    else{
+      var firstcheck = document.getElementById("firstyearbox");
+      firstcheck.checked = false;
+      $("#sem-radio").css("display", "none");
+  
+   } 
+  }
+  
+  function now(event){
+    var sel = $("#" + event);
+    sel.data("prev",sel.val());
+    // console.log("old =" + sel.data("prev"))
+  }
+  
+  function resitCheck(event){
+    var x = event.id;
+    var cnum = x.substring(6)
+    var mnau = cnum.toString()
+    mnau = mnau.substring(mnau.length-3)
+    // console.log("mnau= " + mnau + " cnum =" + cnum )
+    var credit = "chcourse" + mnau
+    // console.log(credit)
+    var chx = document.getElementById(credit).value;
+    var grade = document.getElementById(x).value;
+    if (grade == "E" || grade == "F"){
+      newDiv = document.createElement("div")
+      
+    //   console.log("first = resitradio" + x)
+      selectHTML = "";
+      selectHTML += "<p> Please have you written resit for course" + x.substring(x.length-1) + "</p>";
+      selectHTML += "<input type=radio name=resit" + x + " id=resit" + x + " value=yes" + " onchange=getResitGrade(event," + mnau +")" + " />" + "Yes"
+      selectHTML += "<input type=radio name=resit" + x + " id=resit" + x + " value=no" + " onchange=getResitGrade(event," + mnau +")" + " />" + "No"
+      newDiv.innerHTML = selectHTML;
+      var jkl = document.getElementById("resitradio" + mnau)
+      if (jkl == null){
+  
+        newDiv.setAttribute("id", "resitradio" + mnau)
+        newDiv.setAttribute("class", "resitradio")
+        document.getElementById("individualGrade" + mnau).appendChild(newDiv);
+      }
+      else{
+        newDiv.setAttribute("id", "maindivresit" + x);
+        // console.log(newDiv)
+       // if(newDiv.id ==  "maindivresitcourseresitresitcourse" + mnau){
+          
+        //  document.getElementById("resitradio"+ mnau).appendChild(newDiv);
+        // }
+        // else{
+        var fatherdiv = "divresit" + x.substring(0, x.length-19) + mnau
+        // console.log("fatherdiv = " + fatherdiv)
+        var check1 = document.getElementById(fatherdiv);
+        if (check1 == null){
+          document.getElementById("resitradio"+ mnau).appendChild(newDiv);
+        }
+        else{
+  
+          document.getElementById(fatherdiv).appendChild(newDiv);
+        }
+        // }
+      }
+    }
+    else{
+      if (event.id == "course" + mnau){
+  
+        try{
+          document.getElementById("resitradio" + mnau).innerHTML = ""
+        }
+        catch(error){
+          ;
+        }
+      }
+      else{
+        try{
+          childdiv = "maindivresit" + event.id.substring(0, event.id.length-3) + mnau;
+        //    console.log(childdiv)
+          document.getElementById(childdiv).remove()
+        }
+        catch(error){
+          ;
+        }
+      }
+    }
+  }
+  function getResitGrade(event, cnum){
+    // console.log(event.target.id)
+    //var cnum = event.target.id
+    var rname = event.target.value
+    // console.log("cnum=" + cnum)
+    // console.log("rname=" + rname)
+    // console.log("second = resitradio" + cnum.substring(5))
+  
+    // var man = $("input[name=rname]:checked").val()
+    // console.log(man)
+    if (rname == "yes"){
+      // var x = x;
+      // var cnum = cnum
+      // var x = cnum
+      // console.log(x)
+      var mnau = cnum.toString()
+      var credit = "chcourse" + mnau.substring(mnau.length-3)
+    //   console.log(credit)
+      var chx = document.getElementById(credit).value;
+      
+      newDiv = document.createElement("div")
+      selectHTML = "";
+      selectHTML += "<div id=resitgrade" + cnum + ">"
+        
+        selectHTML += "<h6> Please select your resit grade and credit hours for Course1</h6>"
+        selectHTML += "<p id=gradecreditp> Grade &emsp; &emsp; &emsp; &nbsp; &nbsp; Credit Hour </p>"
+        selectHTML += "<select required" + " onchange=resitCheck(this)" + " id=courseresit" + event.target.id + " name=resitcourse" + cnum + ">";
+          selectHTML += "<option selected disabled hidden value=" + " "  + ">" + "Please select" + "</option>";
+          selectHTML += "<option value=N/A>" + "N/A" + "</option>"
+          selectHTML += "<option value=A>" + "A" + "</option>"
+          selectHTML += "<option value=B+>" + "B+" + "</option>"
+          selectHTML += "<option value=B>" + "B" + "</option>"
+          selectHTML += "<option value=C+>" + "C+" + "</option>"
+          selectHTML += "<option value=C>" + "C" + "</option>"
+          selectHTML += "<option value=D+>" + "D+" + "</option>"
+          selectHTML += "<option value=D>" + "D" + "</option>"
+          selectHTML += "<option value=E>" + "E" + "</option>"
+          selectHTML += "<option value=F>" + "F" + "</option>"
+          selectHTML +=  "</select>"
+          // selectHTML += "<p>" + "What is the Credit Hours for Course" + i + "</p>";
+          // selectHTML += "<div style=text-align:" + "center;" +  " class=chcenter" + ">"
+            selectHTML += "<select required id=chcourseresit" + cnum + " name=chcourseresit" + cnum + ">";
+              // selectHTML += "<option disabled hidden value= " + " "  + ">" + "Please select" + "</option>";
+              selectHTML += "<option selected value=" + chx + ">" + chx + "</option>"
+              selectHTML += "</select>"
+              selectHTML += "</div>"
+              newDiv.innerHTML = selectHTML;
+              var mns = event.target.id.substring(5)
+          
+              newDiv.setAttribute("id", "div" + event.target.id)
+              try{
+                document.getElementById("maindiv" + event.target.id).appendChild(newDiv);
+              }
+              catch(error){
+          
+                document.getElementById("resitradio" + cnum).appendChild(newDiv);
+              }
+              
+              
+              // newDiv.setAttribute("id", "div" + event.target.id)
+  
+              
+      
+    }
+    else{
+      // console.log(event)
+      document.getElementById('div' + event.target.id).remove();
+      // console.log('#maindiv' + event.target.id)
+      // console.log(document.getElementById('maindiv' + event.target.id).innerHTML);
+  
+    }
+  }
+  
+  function getGrades(event){
+   now(event.id)
+   var x = event.value;
+   x++;
+   var year = event.id[10]
+   var sem = event.id[11]
+   var count = 0;
+  //    console.log("year " + year)
+  //    console.log(sem + "sem")
+   try{
+     document.getElementById("getGradesDiv" + year + sem).remove();
+     // count = parseInt()
+   }
+   catch (error) {
+     ;
+   }
+  
+   var newDiv = document.createElement('fieldset');
+   
+   newDiv.setAttribute("id", "getGradesDiv" + year + sem);
+   selectHTML = "";
+   selectHTML = "<p>Please enter grades for Courses offered " + "in Level" + year + "00 Semester" + sem + "</p>";
+   selectHTML += "<br>"
+  
+   for(i = 1; i < x; i++) {
+    selectHTML += "<div id=individualGrade" + year + sem + i + " class=individualGrade" + ">"
+    selectHTML += "<br>"
+    selectHTML += "<h6>" + "Please select your grade and credit hours for Course" + i + "</h6>"
+    selectHTML += "<p id=gradecreditp> Grade &emsp; &emsp; &emsp; &nbsp; &nbsp; Credit Hour </p>"
+    selectHTML += "<select required" + " onchange=resitCheck(this)" + " id=course" + year + sem + i + " name=course" + year + sem + i + ">";
+    selectHTML += "<option selected disabled hidden value=" + " "  + ">" + "Please select" + "</option>";
+    selectHTML += "<option value=N/A>" + "N/A" + "</option>"
+    selectHTML += "<option value=A>" + "A" + "</option>"
+    selectHTML += "<option value=B+>" + "B+" + "</option>"
+    selectHTML += "<option value=B>" + "B" + "</option>"
+    selectHTML += "<option value=C+>" + "C+" + "</option>"
+    selectHTML += "<option value=C>" + "C" + "</option>"
+    selectHTML += "<option value=D+>" + "D+" + "</option>"
+    selectHTML += "<option value=D>" + "D" + "</option>"
+    selectHTML += "<option value=E>" + "E" + "</option>"
+    selectHTML += "<option value=F>" + "F" + "</option>"
+    selectHTML +=  "</select>"
+    // selectHTML += "<p>" + "What is the Credit Hours for Course" + i + "</p>";
+   // selectHTML += "<div style=text-align:" + "center;" +  " class=chcenter" + ">"
+    selectHTML += "<select required id=chcourse" + year + sem + i + " name=chcourse" + year + sem + i + ">";
+    selectHTML += "<option disabled hidden value= " + " "  + ">" + "Please select" + "</option>";
+    selectHTML += "<option selected value=3>" + "3" + "</option>"
+    selectHTML += "<option value=2>" + "2" + "</option>"
+    selectHTML += "<option value=1>" + "1" + "</option>"
+    selectHTML +=  "</select>"
+    selectHTML += "</div>"
+   }
+  //    console.log(selectHTML);
+   newDiv.innerHTML = selectHTML;
+   document.getElementById("numCoursesDiv" + year + sem).appendChild(newDiv);
+  //    console.log(x);
+  }
+  
+  function getCurrentYear() { 
+   document.getElementById("dynamic").innerHTML = "";
+   document.getElementById("dynamic").innerHTML += "<h4 id=big-text>Please input your grades in their respective semesters column</h4>";
+   var cyear = parseInt($("#level").val());
+   cyear++; 
+   var csem = parseInt($("input[name='sem']:checked").val());
+   csem++; 
+  //    console.log(cyear)
+  //    console.log(csem)
+   var sem = 1;
+   var year = 1; 
+   for(let i = 1; i < cyear; i++){ 
+    for(let j=1; j < 3; j++){ 
+     if (i == cyear - 1 && j == csem - 1){ 
+      break; 
+     } 
+     var a = document.createElement("h3");
+     var newptext = "<h4>" + "Level " + i + "00" + " Semester " + j + "</h4>";
+     // newptext += "<br>"
+     // document.getElementById("dynamic").appendChild(a);
+     var newp = document.createElement("h4"); 
+     newptext += "<h6> How many courses did you offer in this semester: </h6>" ;
+     a.innerHTML += newptext; 
+     a.setAttribute("id", "Div" + i + j);
+     // document.getElementById("dynamic").appendChild(newp); 
+     
+     
+     var newDiv = document.createElement('fieldset');
+     newDiv.setAttribute("class", "numCoursesDiv");
+     newDiv.setAttribute("id", "numCoursesDiv" + i + j);
+     var selectHTML = "";
+     selectHTML += newptext;
+     if (i==cyear -1 && j == csem -2){
+       selectHTML += "<p>Click on 'Remove Sem' If you don't have any grades for this sem</p>"
+       
+      }
+      selectHTML += "<select " + " id=" + "numCourses" + i + j + " name =" + "numCourses" + i + j + " onchange =" +"getGrades(this)" + " onmouseover=now(this.id)" + " required=true" + " >" ;
+        selectHTML += "<option selected disabled hidden value= " + " " + ">" + "Please select" + "</option>"
+        for(k = 1; k < 11; k++){
+          selectHTML += "<option value=" + k + ">" + k + "</option>"
+        }
+        selectHTML += "</select>"
+        if (i==cyear -1 && j == csem -2){
+          selectHTML += "<button id=s" + i + j + " onclick=removeSem(this.id)" +">" + "Remove Sem" + "</button>";
+          
+        }
+     newDiv.innerHTML = selectHTML
+     document.getElementById("dynamic").appendChild(newDiv)
+     
+    } 
+   }
+  }
+  function removeSem(eventid) {
+    var x = eventid.substring(1);
+    var y = "numCoursesDiv" + x
+    document.getElementById(y).innerHTML = "";
+    var cyear = parseInt($("#level").val());
+    var newyear = cyear - 1
+    
+    var csem = parseInt($("input[name='sem']:checked").val());
+    if (csem == 2){
+      document.getElementById("sem2").checked = true;
+      document.getElementById("level").value = newyear;
+    //  console.log("oldyear= " + cyear)
+    //  console.log("newyear= " + document.getElementById("level").value)
+    //  console.log("oldsem= " + csem)
+    //  console.log("newsem= " + ($("input[name='sem']:checked").val()))
+    }
+    else{
+      document.getElementById("sem1").checked = true;
+    //   console.log("oldsem= " + csem)
+    //   console.log("newsem= " + ($("input[name='sem']:checked").val()))
+      // console.log("oldsem= " + csem)
+      // console.log("newsem= " + document.getElementByName("sem").value)
+   }
+  }
