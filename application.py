@@ -612,6 +612,10 @@ def gradepredictor():
 def about():
     return render_template("about.html")
 
+@app.route("/voicen/delete-account", methods=["GET"])
+def deleteAccount():
+    return render_template("delete-account.html")
+
 @app.route("/app-ads.txt", methods=["GET"])
 def appAds():
     path = "app-ads.txt"
