@@ -620,6 +620,10 @@ def deleteAccount():
 def privacyPolicy():
     return render_template("privacypolicy.html")
 
+@app.route("/voicen/tos", methods=["GET"])
+def tos():
+    return render_template("tos.html")
+
 @app.route("/app-ads.txt", methods=["GET"])
 def appAds():
     path = "app-ads.txt"
