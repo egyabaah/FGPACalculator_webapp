@@ -616,6 +616,10 @@ def about():
 def deleteAccount():
     return render_template("delete-account.html")
 
+@app.route("/voicen/privacy-policy", methods=["GET"])
+def deleteAccount():
+    return render_template("delete-account.html")
+
 @app.route("/app-ads.txt", methods=["GET"])
 def appAds():
     path = "app-ads.txt"
