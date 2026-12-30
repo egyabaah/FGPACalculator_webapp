@@ -1,5 +1,7 @@
 # UG Partner
 
+> My CS50x final project from 2022 and the first version of UG Partner, kept as I wrote it then. It later became a React Native app with 50,000+ downloads.
+
 #### Video Demo: [UG Partner (FGPA Calculator) - YouTube](https://www.youtube.com/watch?v=gDWsZYTmLZc)
 
 ### Description: 

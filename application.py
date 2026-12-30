@@ -5,14 +5,15 @@ from helpers import Grade, predictGrade
 import string
 import random
 from cs50 import SQL
-from os import environ
+from os import environ, urandom
 from userCount import userCounter
 from sqlalchemy import create_engine
 from sqlalchemy import text
 
 # Configure application
 app = Flask(__name__)
-app.secret_key = "REMOVED_BEFORE_PUBLISHING"
+# Set SECRET_KEY in the environment; without it, a new random key is made at start-up.
+app.secret_key = environ.get("SECRET_KEY") or urandom(24)
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
 
